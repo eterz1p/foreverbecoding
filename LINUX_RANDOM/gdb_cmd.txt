@@ -1,0 +1,34 @@
+*when you want to use GDB use -g compiler flag eg: (g++ -g main.cpp -o a);
+*then run (gdb ./a) OR (gdb -tui ./a) <= THIS SHIR IS OP.
+
+GDB COMMANDS (inside running GDB):
+
+run => duhhh, but... u can also give argv to your program eg: [run argv1 argv2 etc.]
+quit => duhhh x2
+break => sets up a break point eg: (break 7 [line 7], break main [break at function name!])
+next => run program and stop after the next line
+step => with this u can enter functions!
+continue => during debugging, runs the program till the next breakpoint
+set var [x = 19] => change the value of a variable during debugging
+watch => "gdb watch this variable and if anything changes let me know"
+whatis [variable] => tells you the type of a variable.
+finish => tell gdb to finish current function call and stop (pop stack frame and stop.)
+list, list [line number] => prints the program around where you currently are in the debigging process.
+print [variable] => prints the current variable value.
+up, down => peek up and down the call stack.
+display => display the value of some variable at every call to next or something.
+undisplay => undisplay =||=
+backtrace => prints out the entire call stack (looks super useful :D)
+info breakpoints => self explanatory (info is not only used with breakpoints)
+delete [id number] => for example with breakpoints u can delete them if they are no longer useful.
+
+U CAN ALSO DEBUG IN REVERSE! [feature finicky!]:
+target record-full => from this point onward records everything that happens in a program. (varaibles values revers too)
+reverse-next => self explanatory
+
+
+
+
+
+
+

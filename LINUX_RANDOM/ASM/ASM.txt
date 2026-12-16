@@ -1,0 +1,6 @@
+# AT&T #
+as exit.s -o exit.o | CREATES OBJ FILE.
+ld exit.o -o exit   | LINKS PROGRAM TO EXECUTABLE.
+# Intel #
+nasm -f elf64 file.asm -o file.o
+ld exit.o -o exit

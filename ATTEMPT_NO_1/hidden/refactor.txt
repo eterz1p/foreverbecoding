@@ -1,0 +1,142 @@
+///////////////////////////////////////////
+// Platform/Window Layer
+///////////////////////////////////////////
+typedef struct {
+    GLFWwindow* handle;
+    int width, height;
+    int display_width, display_height;  // Framebuffer size (for HiDPI)
+    bool resized;
+    bool is_fullscreen;
+    char title[64];
+} Window;
+
+///////////////////////////////////////////
+// Rendering Device (OpenGL Backend)
+///////////////////////////////////////////
+typedef struct {
+    // Shaders
+    GLuint default_program;
+    GLuint quad_program;
+    GLuint draw2d_program;
+    
+    // Textures
+    GLuint dirt_texture;
+    GLuint font_texture;
+    
+    // Geometry (VAOs/VBOs/EBOs)
+    struct {
+        GLuint vao, vbo, ebo;
+        size_t index_count;
+    } cube;
+    
+    struct {
+        GLuint vao, vbo, ebo;
+        size_t index_count;
+    } dungeon_floor;
+    
+    struct {
+        GLuint vao, vbo, ebo;
+    } fullscreen_quad;
+    
+} RenderDevice;
+
+///////////////////////////////////////////
+// UI State (Nuklear)
+///////////////////////////////////////////
+typedef struct {
+    struct nk_context ctx;
+    struct nk_font_atlas atlas;
+    struct nk_glfw glfw;  // If using the GLFW backend struct
+    
+    // UI state variables
+    bool show_debug_window;
+    bool show_settings;
+    float ui_scale;
+} UI;
+
+///////////////////////////////////////////
+// Camera
+///////////////////////////////////////////
+typedef struct {
+    mat4x4 view;
+    mat4x4 projection;
+    vec3 pos;
+    vec3 direction;
+    vec3 up;
+    float yaw;
+    float pitch;
+    float fov;
+    float speed;
+    float near_plane;
+    float far_plane;
+} Camera;
+
+///////////////////////////////////////////
+// Input State
+///////////////////////////////////////////
+typedef struct {
+    bool actions[ACTION_COUNT];
+    bool keys_pressed[GLFW_KEY_LAST + 1];
+    bool keys_released[GLFW_KEY_LAST + 1];
+    vec2 mouse_pos;
+    vec2 mouse_delta;
+    bool mouse_captured;  // For FPS camera vs UI mode
+} Input;
+
+///////////////////////////////////////////
+// Game State
+///////////////////////////////////////////
+typedef struct {
+    Terrain dungeon[DUN_SIZE][DUN_SIZE];
+    DungeonMesh* dungeon_mesh;
+    
+    // Player state
+    vec3 player_pos;
+    Direction player_facing;
+    
+    // Game logic state
+    bool paused;
+    int current_level;
+} GameState;
+
+///////////////////////////////////////////
+// Timing/Performance
+///////////////////////////////////////////
+typedef struct {
+    double current_time;
+    double delta_time;
+    double last_frame_time;
+    
+    // Performance metrics
+    double ms_per_frame;
+    double avg_fps;
+    unsigned int frame_count;
+} Time;
+
+///////////////////////////////////////////
+// Settings/Config
+///////////////////////////////////////////
+typedef struct {
+    // Runtime settings
+    float mouse_sensitivity;
+    bool vsync_enabled;
+    bool wireframe_mode;
+    
+    // Startup config
+    bool start_fullscreen;
+    bool start_focused;
+} Settings;
+
+///////////////////////////////////////////
+// Main Engine/App Context
+///////////////////////////////////////////
+typedef struct {
+    Window window;
+    RenderDevice renderer;
+    UI ui;
+    Camera camera;
+    Input input;
+    GameState game;
+    Time time;
+    Settings settings;
+} Engine;

@@ -1,0 +1,15 @@
+#pragma once
+namespace id {
+  enum class Number { ONE, TWO, THREE, FOUR };
+  enum class Color { BLUE, RED, GREEN, YELLOW };
+}
+
+namespace Brd {
+  enum class Location {
+    HOME_SQUARE,     // Starting area, not on board yet
+    START_TILE,  // Entry square for a color
+    MAIN_TRACK,    // On the main circular track
+    HOME_COLUMN,   // In the final approach to finish
+    FINISHED       // Completed the course
+  };
+}

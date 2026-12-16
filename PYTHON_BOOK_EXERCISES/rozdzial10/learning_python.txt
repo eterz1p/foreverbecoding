@@ -1,0 +1,5 @@
+In Python you can read from files using pathlib module.
+In Python you can later edit those files.
+In Python you can write simple games.
+In Python you can create lists in lists.
+In Python you can create classes.

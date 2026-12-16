@@ -1,0 +1,28 @@
+Slot	           Accessor Function
+    
+listener-socket	   dizzyserver-listener-socket
+ip	               dizzyserver-ip
+port	           dizzyserver-port
+running-p	       dizzyserver-running-p
+
+;; 1. Variable assignment (setq)
+(setq x 10)        ; sets variable x
+
+;; 2. Struct slot assignment (setf)
+(setf (dizzyserver-ip *dizzy-server*) "192.168.1.1")
+(setf (dizzyserver-running-p *dizzy-server*) t)
+
+;; 3. Increment numeric slot
+(incf (dizzyserver-port *dizzy-server*))  ; port now 8889
+
+;; Create
+(setq *dizzy-server* (make-dizzyserver :running-p nil))
+
+;; Inspect
+(dizzyserver-running-p *dizzy-server*)   ; => NIL
+
+;; Modify
+(setf (dizzyserver-running-p *dizzy-server*) t)
+
+;; Inspect again
+(dizzyserver-running-p *dizzy-server*)   ; => T

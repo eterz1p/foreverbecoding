@@ -1,0 +1,2176 @@
+//////////////////////////
+//  FOREVER BE CODING   //
+//  by eterz1p          //
+//////////////////////////
+
+[ FRESH INTRO ]
+
+Hello, I'm Eter
+
+And for the last couple of months i've been working on this video.
+It started out mostly as a joke, but it quickly grew into something much bigger.
+
+It's hard for me to categorize what this video really is...
+
+Modesty aside thou, this is probably the most detailed story out there
+of how someone actually learned to code - with every stumble, every win,
+and the obsession that fueled everything I did.
+And it wasn't easy, because I basically had to tell the story of almost
+two years of my life. Because programming was my life.
+
+And If you're just starting out, or thinking about starting your journey with programming,
+I think you'll get a lot out of this.
+
+Also...
+Since this is my first video - and I made it as I went along - it's also kind of cool to watch
+the progression happen in real time.
+You can witness how my editing style evolved over time and how I gradually became more comfortable
+on the mic. That's actually why I'm recording this intro now - and from around the 2-minute mark,
+it gets a lot more bearable to watch, I'd say.
+
+In the description, you can find a link to a ZIP file containing all of the
+source code I've ever written, released into the public domain.
+
+Enjoy the video.
+
+#endif /* FRESH INTRO */
+
+In this video, I want to take you through the story of how I actually learned to code: 
+the major obstacles I hit, the exact resources that got me through, 
+the coolest projects I managed to build, 
+and the single most important concept that changed everything for me.
+
+// But first, we need to clear one thing up.
+// I got really addicted to programming, and before
+// I knew programming, I was addicted to gaming.
+// And the games I played used to look more like these ones.
+// Sooo... I guess I should have seen it coming that programming
+// would hook me in as much as it did. 
+
+Since I basically knew nothing about programming or how to even get started
+I began scouring the internet...
+Reddit, youtube videos, random websites, you name it.
+My goal was to find the 'best' programming language to start with,
+the best resources to learn from,
+and the absolute best way to actually learn how to code.
+
+So after i was done with the reaserch
+My brain basically distilled everything down to three main takeaways:
+1.The programming language doesn't matter.
+(Which, looking back at it now, I actually disagree with a bit-but we'll get back to that later.)
+2. Pick one resource, stick with it, and actually complete the exercises.
+3. You have to build projects.
+
+So, with all that said... what did I actually go with you might ask?
+
+Yes, I ended up picking Python as my first programming language,
+paired with the book Python Crash Course.
+
+So yes, Python it was. And oh boy, back then, I couldn't even imagine how much
+my whole mental model of what programming really is would change as I progressed.
+
+The book was basically split into two sections. 
+The first half introduced all the core programming fundamentals-
+things like variables, lists, dictionaries, and program flow. 
+The second section was three distinct projects that you built along with the author.
+
+So i got to work, i basically started a routine where i woudl sit for 2h per day
+just going along with the book, while completing all the exercises and experimenting on my own.
+All that while also in my spare time just searching for more information about programming in general.
+
+So I got to work.
+I essentially built a routine where I'd sit down for two hours a day, following along with the book,
+completing all the exercises and also experimenting on my own
+all while spending my spare time reaserching even more about programming in general.
+
+Luckily, I still have almost all of my projects from back then
+and here are a few of them.
+
+// SHOW PYTHON PROJECTS.
+
+Also, down in the description, I've linked a ZIP file containing most of the projects
+I've built since I started coding.
+
+Anyway, back to the story...
+The second I saw how you can iterate over something with a for loop,
+it honestly felt like I unlocked a superpower.
+
+Right then, I realized that programming was for me.
+For the next year and a half, coding was basically the only thing on my mind-
+it felt like a game I'd always wanted to play.
+
+Also, I barely touched AI back then.
+Everyone said beginners should avoid it, so i used it very sparingly.
+In fact, I was on Stack Overflow so much that I got rewarded for visiting it 30 days in a row.
+
+Okay... so after I got through the first part of the book
+it was time to pick a project to follow along with.
+As you might have guessed, I decided to build a game - Space Invaders clone made with Pygame.
+
+How did it go? I didn't even finish it properly.
+Once I had a rough idea of how to structure a game,
+I was basically on my own.
+
+//////////////////
+// PYGAME PHASE //
+//////////////////
+
+It was somewhere around that time I realized how much
+I still didn't know about programming 
+and how hard it can really be sometimes.
+But the amount of passion I had for it is
+what really helped me push through the rougher times.
+
+What I also want to mention is that I already knew I would eventually move to C++.
+You know - game engines, 3D graphics, simulations, roguelikes...
+choosing C++ basically aligned perfectly with my interests.
+
+However back then, I knew it was still too early to switch, as it would only hinder my progress.
+And that's what people on the internet were saying, right? 'The programming language doesn't matter.'
+Well, on some level this is true, but now I have a few thoughts on that.
+But more on that later...
+
+Okay... so i started building projects - like, a ton of them.
+
+My loop was basically this:
+    Work on a project
+    Research what I don't know
+    Apply it
+Rinse and repeat.
+
+I soon realized that if I wanted to be serious about coding, I needed to learn math.
+I mean, I had basic arithmetic down, but that was really it.
+
+So, in the moments I wasn't working on a project, I was studying math.
+
+and to my complete surprise,
+I was watching YouTube lectures, 
+taking notes, and actually enjoying 
+the process of studying for the first time ever.
+
+// GREY OUT AND PAUSE
+At the end of the video i will show you how much filled notebooks i've managed to
+acumullate to this day and pls dont skippppp, pls dont skiiiip.
+
+// SHOW MR SCIENCE
+Also, a huge thank you to the Math and Science guy
+I really can't recommend his work enough.
+He's such an excellent teacher, and he's the reason trigonometry finally clicked for me intuitively.
+Here's the sine and cosine visualizer I built to celebrate that moment.
+
+Another crucial skill I developed back then was understanding vectors.
+Seriously! they're an amazing tool that I never even knew existed before!
+And this book right here is what helped me out the most to grasp them.
+
+// SHOW NATURE OF CODE
+
+// FEELINGS TANGENT...
+Sorry for that little tangent on math...
+but now we're going to take another detour and talk about feelings.
+
+Feelings? In a video about programming?
+
+Yes, and I'll explain why in a moment.
+
+so as you can probably tell, at the time, I was really getting into coding wich in
+turn led me to finally 'demystify' math by 'anchoring' it in real life.
+I don't know how to convey this better to you than saying 
+that programming like de-abstracted math for me.
+
+But beneath all that excitement, I felt like I had been robbed.
+
+Because here I was, finally enjoying math, programming, and learning
+things our education system never really pushed me toward when I was younger. 
+Instead, I finished school with the internalized belief that I was just bad at math,
+that programming wasn't for me, and most importantly, that I just don't like to learn.
+
+...which, as it turns out, was complete and utter bullshit.
+
+So I think this little anger I had in me was also the thing
+that fueled my obsession towards programming even further.
+
+// END OF FEELINGS SEGMENT.
+
+Okaaaay, anger and existential realization aside - back to Pygame.
+
+So, I kept building projects, which were getting a bit better with each iteration.
+But eventually, I reached a point where I felt like my skills had plateaued.
+It felt like I just couldn't bridge the knowledge gap - like something crucial was missing.
+
+At the time, though, I blamed it on my lack of experience and just kept grinding.
+You have to remember, I was only about two or three months into programming
+so looking back, I wasn't entirely wrong.
+
+// BREAK FOR WALKERS //
+
+As the days flew by, my mind was pretty much consumed by programming,
+i just kept thinking about it all the time. 
+I remember trying everything just to get a better.
+
+So, if I wasn't programming,
+or consuming anything and everything related to programming,
+I was thinking about programming. And not just passively thinking;
+but actively trying to piece all those concepts together.
+
+And that stuck with me for the rest of the journey.
+
+So yeah, I was in, and I was deep.
+
+############
+Anyway, as the project stack kept growing,
+I was also exploring different ways to improve.
+
+For example, I remember doing follow-along tutorials from this channel,
+which, back then, helped me massively with program structure.
+
+I also started incorporating more and more AI 
+mostly to critique my code, explain someone else's code, or help with math.
+Though, I always tried to cross-verify everything it generated with other sources.
+
+And that was right around the time YouTube algorithm started recommending this guy...
+
+TSODING, UGA BUGA SOFTWARE DEVELOPER.
+
+Okay Quick context: back then, it was really hard for me
+to distinguish good resources from bad ones,
+or good advice from bad advice - you get the idea.
+
+But when I first stumbled upon his content,
+I instantly knew he knew what he was talking about.
+I mean, just look at him - he even looks like a real programmer!
+
+Jokes aside though, Tsoding was one of the very first people who triggered
+a real shift in how I viewed programming. Something about the way he talked about software, 
+and his whole take on programming, just really resonated with me back then.
+Now I can safely say he shaped me as a programmer.
+
+########
+
+// PYTHON LAST 3 PROJECTS. //
+
+Before we move on to what happened next,
+this feels like the perfect time to
+show you my most notable projects from the Pygame era,
+projects I was genuinely proud of back then.
+
+1. Unbeatable tic tac toe
+
+Okay, so the name is pretty self-explanatory, I guess.
+I managed to built this three months into my programming journey.
+It uses the minimax algorithm to let AI pick the best move,
+which meant I also had to wrap my head around recursion - and trust me, that was tough.
+
+2. Mineswepeer
+
+Yes, good old Minesweeper.
+This is basically a clone of Windows Minesweeper,
+as I implemented and modeled it after pretty much all the features it had.
+no smiley face tho.
+To this day, it's still my biggest Python project in terms of line count.
+So yeah, what else is there to say? It actually works, and it's a fully-fledged game.
+
+3. Point Thrower
+
+So at first glance, this project might not look that amazing
+it's just a rotating 3D cube, after all, and on top of that, it's fake 3D.
+But hold on...
+First of all, it was the very last Python project I did before I moved on, so it has a special place in my heart.
+Second, I actually came up with the idea of how to make this basic 3D illusion all on my own.
+
+The basic idea is this: we have eight points total, split into two four-point squares.
+We offset one square in relation to the other in a given direction,
+connect each corresponding vertex with a line,
+and use a standard 2D rotation formula to rotate all the points around a fixed origin.
+
+And yes, that's why i called it 'Point Thrower.' Don't judge me - 
+it made sense in my head at the time! And it still does XD
+
+// END OF PYTHON PROJECTS SHOW OFF
+
+And that's where the Pygame phase ends...
+Finally it lasted around 5 months.
+
+Of course, I built way more projects during that time using python - some smaller, some bigger -
+But I tried to keep the pacing of the story moving forward.
+
+That said, I think this is a good time to introduce what I consider some needed context.
+
+Okay, so first of all, looking back from today's perspective, I had zero clue what i was doing back then.
+Sure, I could make some cool-looking visualizations, as i woudl call them really,
+by following the book's rough project outline, but that was really it.
+I genuinely knew very little about what programming actually was...
+
+Also I didn't even realize how lost I was and how much more lost I'd get in the near future.
+But we'll get to that, I promise...
+
+Still, it wasn't all bad.
+The main things Python taught me back then were:
+
+    Control flow,
+    How to work with arrays,
+    Basic game loop structure,
+    Boolean algebra,
+
+So in hindsight, I was locked in that stage for far too long, but my motivation was as high as ever...
+But at the same time, I was slowly falling into a trap, more and more...
+
+///////////////
+// LEARN C++ //
+///////////////
+
+#### WOW. Theres still a lot of work ahead of meeee.
+
+Why have I waited so long to make the switch to C++?
+
+I don't know - maybe out of comfort? I was already comfortable with Python.
+Maybe it was because I didn't really understand back then what 
+switching programming languages would actually change.
+
+Little did I know, switching languages was about to change everything.
+
+So naturally, when making the move from Python to C++, I already had a plan.
+Basically, everyone on the internet recommended one site:
+
+LearnCpp.com
+
+So that's where I started...
+
+Now, what was the state of my C++ knowledge at the time?
+First, it's more "low-level" - which meant absolutely nothing to me back then.
+Second, it's faster than Python.
+Third, it's what people mainly use to build video games.
+So yes, pretty much NULL...
+
+There I was - back in tutorial land.
+
+Suddenly, I was a total noob again.
+All these brand-new concepts were coming at me at once - things Python had completely abstracted away.
+But at the same time, I was hyped. In fact, I instantly regretted not making the switch sooner.
+
+I finally learned about different data types, their widths in memory,
+switch statements, pointers, references, and more.
+I right away loved the feeling of having more control over my code.
+
+Unfortunately, I lost nearly all of my source files from C++ beginnings.
+I remember switching from VS Code to Visual Studio - and yes, my first editor was VS Code,
+and yes, I mainly switched because Visual Studio looked badass.
+But Visual Studio did something to my early C++ projects, and I can't find them anymore.
+For the most part, though, they were just exercises from learncpp.com and basic terminal apps.
+
+Just to be clear, I don't want this video to become mostly a source code/projects showcase.
+I'd rather focus on my self-taught learning journey, obsession behind it,
+and what it's really like to learn to code in this day and age.
+But don't worry, I still have plenty to show you, just don't expect code deep dives in this video.
+
+Anyway... I figured out pretty quickly that I needed to focus
+mostly on theory for a while, because the switch made me realize
+how much I still didn't know about the absolute basics.
+
+The process mostly went like this:
+I worked through LearnCpp, making sure not to miss any exercises and testing every
+new feature directly in code. At the same time, I took physical notes and researched
+topics in the background whenever I wanted to dig a bit deeper.
+That was pretty much all the code I was writing back then.
+
+### start 3 breakthroughs ###
+
+These are the biggest breakthroughs I had at the time,
+all coming from dropping to a lower layer of abstraction:
+
+1. 
+First off, pointers...
+The fact that you can just store a memory address in a variable - and then use it however you like...
+How on earth was I not introduced to this sooner?
+That capability alone was a massive breakthrough for me.
+
+And for anyone who doesn't know what a pointer is, all you really need to know is that...
+(javidix9)
+
+2.
+Second, learning about different data types and how they can have different byte widths in memory.
+Sure, I'd probably heard that a million times before moving to C++,
+but actually experiencing it firsthand in code was a truly grounding moment.
+
+3.
+new and delete definitely come to mind as well.
+Basically the whole concept of allocating memory and then needing 
+to free it later was a huge realization for me.
+
+#### end 3 breakthroughs
+
+So as you can see, all three of these concepts are deeply tied to memory.
+And yes, memory is that single most important concept I teased earlier.
+Still, it would take a long time before I actually understood how to work with it properly.
+But I'll keep you updated as we go throughout the video.
+
+### OPP INTRODUCTION ###
+
+Obviously, I didn't finish all of LearnCpp. But I did complete it up to - and including...
+
+[SHOW OOP]
+
+Yes, I think it's time we finally add Object-Oriented Programming into the equation here.
+
+I'll be honest straight away: OOP really messed up my programming abilities.
+Or rather, it was what I'd call "Object-Oriented Thinking" 
+which I adopted while constantly forcing my code into an object-oriented style.
+
+You see, in the beginning, when my Python projects were just simple terminal programs
+and before I got introduced to OOP, I wrote them in a straightforward procedural style,
+without really thinking about it..
+You can easily see that if you look at my early projects.
+But as time went on and I got deeper into coding, I slowly fell into the Object-Oriented Trap.
+
+And Looking back, falling into that trap was almost inevitable,
+
+Put yourself in a beginner's shoes for a second...
+Objects? Everyone talks about them, so they must be important, right?
+C++? The language I kind of looked up to is an "object-oriented language"
+and it has classes - the classic object-oriented syntax.
+On top of that, modeling code after real-world objects just felt intuitive.
+It somehow made sense to my mind - and, as I'd figure out later, much less so to the machine.
+
+Basically, OOP was everywhere, and it was hard not to fall into that style of thinking
+especially for someone who was just starting out, all on their own, without any real guidance.
+
+But my obsession certainly didn't help, because at some point I got hyper-focused
+on trying to figure out what OOP was really about - and that mindset only intensified 
+as I moved to C++. I kid you not, I even have a section somewhere in my notebooks
+dedicated entirely to SOLID design principles...
+
+So, why am I telling you all of this?
+Because now we are entering a period of real struggle...
+one that I believe my drive to get better only fueled.
+
+////////////////////
+// Post learn c++ //
+////////////////////
+
+### Obsession interlude. ###
+
+Before we move on - you've probably noticed I keep calling this an obsession.
+It's not a coincidence, and we'll talk about it later. But for now, all you really need to keep
+in mind is that I'm not exaggerating when I say I was obsessed.
+I felt the need to tell you this now,
+because it'll help you follow the story and give you a better sense of what I went through.
+
+So now that we are on the same page...
+Just imagine channeling all of that obsessive energy
+into understanding and structuring code entirely through an OOP lens.
+
+### Obsession interlude. ###
+
+So the project I decided to tackle next was a LUDO GAME made in terminal.
+
+Why terminal? I instantly saw huge learning potential in sticking strictly to 
+terminal-based programs for a while. Plus, I really didn't want to deal with all
+the headaches of linking external libraries yet.
+Simply put, I knew my fundamentals needed a lot more work.
+
+And guys, the amount of times I rewrote this project without even implementing
+any actual functionality was wild. 
+
+So Instead of writing actual implementation code,
+I got sucked into overthinking what should and shouldn't be a class.
+Before I even touched the keyboard, I was already trying to map out the whole
+architecture and object interactions, not to mention adding getters and setters to every member.
+
+I like to think that I had developed a pretty severe case
+of Object-Oriented Thinking Syndrome back then.
+
+Here, Jonathan Blow describes perfectly what I was going through.
+
+[FIRST JONATHAN BLOW]
+[  JB CLIP ON OOP   ]
+
+Looking back now, I can see I was trying my hardest to apply this
+mental model of programming to actual - let's call it - tangible hardware.
+But at the time, it was more of a feeling that I was missing something.
+Like something I couldn't quite put my finger on.
+And I was trying my absolute hardest to solve this puzzle.
+
+It was definitely frustrating at times - yeah, that's just how I am when I'm passionate about something -
+but that only motivated me to study even more. 
+Which, in turn, led me to focus my efforts on the wrong things, 
+only deepening my overall confusion.
+
+I tried learning and implementing different design patterns,
+like the Factory pattern, Observer pattern, or Singleton pattern,
+genuinely thinking that this was what I was missing.
+I read and studied UML diagrams, though fortunately, that phase didn't last too long.
+I even tried looking up what this Boost C++ library was after seeing so many people mention it.
+Do LeetCode, learn data structures and algorithms, write unit tests... 
+pretty much every piece of advice I found on the internet, I tried back then.
+Honestly, I can't even remember them all.
+
+Even the C++ language itself only added to the confusion.
+All those std:: library functions... yes, Mersenne Twister, I'm looking at you.
+All the different do's and don'ts,
+god knows how many different ways of simply initializing a variable,
+What's modern and what's not modern,
+and countless other C++ quirks...
+
+And don't even get me started on the source code.
+Have you ever tried reading through a std::vector implementation?
+I tried, and it only discouraged me from reading code altogether.
+
+Take even something as simple as namespacing.
+Sure, I get its purpose now - it's actually one of C++'s more sensible features.
+But when you are just starting out, it adds another layer of complexity you don't need.
+
+It's not that I'm bashing C++, that's not the purpose of this video, 
+and there are plenty of other languages that would cause the exact same issue.
+But when I was still a beginner, I had no way of knowing what was important and what was just noise.
+Overall, if I had to sum up my experience back then in a single word, it would be confusion.
+
+[CONFUSION SUMMED UP]
+
+On the brighter side, though...
+Learning C++ syntax definitely opened the door to
+a lot more learning resources that I now had access to.
+And it's because of that, I think, that the next big breakthrough happened...
+
+Reading other people's source code. 
+
+Why did it take me so long? I honestly don't know.
+It feels so obvious and simple way to level up now,
+but back then, it just hadn't occurred to me. Not to mention
+completely bouncing off that C++ standard library code...
+
+Anyway, I was scrolling through YouTube, watching programming content as usual,
+and I remember stumbling upon this video...
+
+
+[Show Matt Early Randomizer YT] 
+
+
+[GIT INTERLUDE]
+Since I'm about to discover the most useful Git command for learning purposes,
+I'd like to briefly share my experience with it up to this point.
+
+Of course, I've looked into git back in my Python days
+but it seemed irrelevant to focus on beyond getting a rough idea of what it was for.
+Besides, my projects were all contained in a single file anyway.
+So if I wanted to experiment or add any new feature, I'd literally just copy the
+source file and call it something like source_file_git.py
+[GIT INTERLUDE END]
+
+This was actually the first repo I ever cloned.
+It was the perfect size - not over-engineered - and it showed me that it's 
+possible to write programs without overcomplicating things.
+Still, it would take much more, including nearly a breakdown as you'll soon see,
+to overcome my syndrome...
+Overall, the mere fact that I read and understood this code taught me
+more than any tutorial I had read at the time.
+
+What about that Ludo game? I never actually finished it...
+But with each iteration, it slowly got better, 
+and in one of the latest versions, I incorporated many of the things I learned
+from that open-source project.
+
+Altogether, from the moment I first picked up C++ 
+to where we are now, only about two months have passed - 
+stretching from April through June 2025.
+
+So, what was going to be my next step? It's probably not what some of you might have expected,
+at least not yet... C u in the next chapter...
+
+///////////////
+// LINUX ERA //
+///////////////
+
+### LINUX ERA INTRO ###
+
+I've always loved computers.
+In fact, I still vividly remember the day I got my very first PC running Windows 98.
+From there, I went through what I'd call is the classic Windows evolution:
+upgrading to XP,
+skipping Vista at home - though I was forced to use it on school computers
+moving on to Windows 7, then 10, and finally landing on Windows 11 today.
+I even remember using Windows Millennium Edition in my school library to play Quake II over LAN.
+
+But i've never tried Linux.
+Which meant I lacked that perspective of just how
+different an operating system could actually look and feel.
+To me, an operating system was just whatever Windows was.
+
+I don't remember exactly what pushed me to finally make the switch.
+I guess I just wanted to explore - because if there's one thing I've learned,
+it's that stepping out of your comfort zone brings a much deeper understanding.
+
+### LINUX ERA INTRO END ###
+
+First things first: I installed Arch, btw.
+
+I followed this tutorial from Learn Linux TV - who I can't praise enough for Linux content.
+Back then, whenever I wanted to know more about Linux-specific stuff, that's where I looked first.
+Of course, I took the manual path rather than using archinstall
+and I even have a few photos of the installation process.
+
+[SHOW PHOTOS]
+
+Okay, so what were my first impressions?
+Let's just say that I haven't felt such joy in a
+long time just using and tinkering with my machine.
+That switch alone instantly made computers like ten times cooler.
+And that's where things finally started heading in the right direction.
+
+You might think, 'Great, another Arch Linux fanboy.'
+But this isn't really about Linux. It's not about this distro or that distro,
+or even Linux versus Windows.
+
+What actually made the biggest diffrence was getting under the hood so to speak.
+What do I mean by that?
+
+Let's just say that I started interacting with my computer mostly through the terminal.
+Maybe it's just me, but that fact alone - 
+coupled with shattering my old assumptions about what
+an operating system actually is and realizing that not every OS needs to behave like Windows
+did wonders for my overall understanding of computing. 
+And I would argue that made me a way better programmer instantly,
+without writing a single line of code.
+
+Of course, there were plenty of other factors at play here besides terminal usage,
+but we'll get to those as they arise.
+That said, from this point onward, 
+Linux became my daily driver for several months...
+
+[ THERES SO MUCH ]
+
+Okay, There's so much to cover here, I don't even know where to start.
+It was during this phase that I had a lot of 'aha' moments
+and explored many different areas of computer science.
+I'll do my best to condense it all for you, so let's break it down.
+
+[ THERES SO MUCH END ]
+
+After I familiarized myself with the new system,
+I shifted my focus back to programming.
+
+But for a while, my focus shifted not to building projects per se,
+but to the overall development ecosystem. Since all of this was pretty new to me,
+I started diving into things like compilers, build systems, tools etc.
+
+This was when I learned about how C++ compilation pipeline looks like,
+what are and diffrences between static and dynamic libraries,
+It was just a lot of fun exploring all of it.
+
+It might sound funny, but it was back then I realized that
+a compiler is really just a single executable.
+And all you're really doing is passing your source file to it, along with a few flags.
+
+But you know, let's just say that VS really tried it best to obfuscate that
+simple fact from me XD.
+
+[CS50 Mention]
+Also during that time, I remember watching Harvard's CS50 lectures.
+I'd recommend CS50 to anyone getting into programming - especially the memory lecture.
+For me, that was definitely another stepping stone in understanding pointers and memory in general.
+
+Okay, but what about the code I was writing back then?
+
+At the time, I was constantly writing small test programs to experiment
+with features that caught my attention.
+It was around then I discovered system calls and started exploring man pages
+and other documentation style resources I now had access to.
+You can imagine I was completely absorbed by all these new possibilities
+and I was constantly on the hunt for new information.
+Just getting to know low-level systems stuff really fascinated me.
+
+But on the - let's call it - more serious projects side,
+things weren't quite as smooth. 
+
+For a while, I spent most of my
+time fighting with build systems
+and trying to link everything correctly.
+
+Ever since my Python days, I'd wanted to try out SDL,
+so that was my library of choice. And as for the build system,
+everywhere I looked people were recommending CMake, so I just went with that.
+
+It took some figuring out, but that was nothing compared to the elephant in the room: OOT syndrome.
+
+I don't remember exactly what was going through my mind back then,
+but what I do remember very clearly is that writing projects - 
+especially those trying to be something slightly bigger - 
+was becoming harder, not easier, and also increasingly frustrating.
+Of course new language, new system, new library.
+Those definitely played a role here. But hear me out.
+
+Let's take a look at a project that marks what I consider the peak of my Object Oriented Thinking.
+It's not much - I was just trying to build some 2D Minecraft-style game, whatever.
+But let's dive into the underlying code.
+
+Obviously, we need a Chunk object and a Block object.
+Oh, and we'll divide each chunk into slices! Boom - new object.
+But wait, how do we actually generate and modify all these chunks?
+Easy. Toss in a Chunk Tool and a Chunk Generator.
+
+Now, all we have to do is write the actual code.
+
+But now I had to shoehorn my code to fit whatever
+object structure I envisioned at the beginning.
+And because of that, whenever I ran into a problem, there was always the possibility,
+that my "object structure" was wrong to begin with.
+And coding like that was getting unbearable...
+
+I genuinely felt like I wasn't getting any better - if anything, I was getting worse.
+It might sound crazy, but it seemed like my skills were actively deteriorating.
+Sure, maybe I was being too hard on myself, but even taking a step back,
+you can't argue that something like Minesweeper from my Python days
+had more functionality than whatever this was trying to be.
+And I could see it, too.
+Because of all this, I was getting increasingly frustrated and started thinking
+that maybe coding just wasn't for me after all...
+
+### BREAKING FROM OOP ###
+
+Alright, but we need to finally address the main question:
+How did I actually break out of this mindset?
+
+You see, while doing a lot of research on OOP, I saw people here and there criticizing it.
+But since they were in the minority, I pretty much ignored them at the time.
+
+However, after all of this, I slowly started entertaining the possibility
+that OOP itself might actually be the problem.
+
+But before we get into the specifics, let me share a little backstory with you.
+I consider it the symbolic end of my OOT syndrome.
+
+So after all the frustration and helplessness started piling up,
+it must have been my tipping point, because I remember thinking to myself,
+"Alright, ignore everything you learned - ignore objects, classes, SOLID, clean code,
+separation of concerns, whatever - 
+and let's just code a simple hangman game. If you couldn't even do that, you were done."
+
+So, I literally just did that. And somehow, I was able to build something a
+little more complex and complete again - simply by thinking through the code line by line
+and kinda, putting aside, everything I learned up to that point.
+
+*
+Now, looking back, this moment probably wasn't anything groundbreaking,
+but like I said, it's symbolic and somehow stuck with me.
+*
+
+But what without a doubt was a groundbreaking moment - one that killed off my OOP mindset
+and had a massive impact on the rest of my coding journey - was stumbling across this video.
+
+[ Where does bad code code from ]
+
+Meet my Lord and Savior, Casey Muratori.
+First of all, just so we're clear:
+I'm basically a Casey fanboy at this point, and I probably will be for the rest of my life.
+I'm pretty much that guy from the comment section: whenever I see Casey Muratori, I click.
+And I'm not even exaggerating when I say that.
+But I have a really good reason for it - because if I had to pick the single person
+who influenced my programming journey the most, it would be Casey.
+
+Since I'd actually like to finish this video at some point,
+I can't really summarize the whole thing here.
+But what you should know is that this video really resonated with me.
+It finally made me realize that it's okay not to stick strictly to all
+that Object-Oriented Programming stuff.
+Because in a sense, I brought it on myself.
+I tried so hard to make OOP click that I completely fell into the mindset.
+But seeing someone who, as you can tell at a first glance, really knows his stuff - 
+saying things that directly contradict what felt like the majority of the online programming
+community was saying, was something that I really needed.
+That stripped OOP of its importance in my eyes,
+allowing me to finally begin to slowly heal.
+
+And when I say slowly, I mean it.
+
+Well, maybe it didn't last that long, in the grand scheme of things.
+But it also wasn't an instant process.
+
+You see, at that point, my mind was so deeply entrenched in object-oriented thinking
+that I genuinely had to force myself to throw out the concept of an 
+'object' out of my head.
+
+But luckily for me, Casey came to the rescue once again.
+
+[Show how to dith oop mindset.]
+
+And those words became my guiding light -
+not only when breaking away from the OOP mindset,
+but throughout the rest of my coding journey.
+Even to this day, whenever I get lost or catch my mind wandering off, I recall those words. 
+You could say they help keep me grounded, and I consider it the best tip for programming
+I've ever received.
+
+And I just remember being really happy overall,
+because I finally found a way out of this self-imposed prison,
+which I wasn't even aware I was trapped in. 
+As a result, Coding became more enjoyable,
+and in a sense, more straightforward and natural.
+And I think it's all thanks to Casey - listening to him was the
+catalyst for this entire shift, and I'm deeply grateful to him.
+
+[ C++ -> C ]
+
+You can't really mention Casey Muratori without bringing up Handmade Hero, right?
+Well, of course I knew about the series at the time, but since I didn't want to go back to Windows
+just yet, the only part I had actually watched was his 'Intro to C'.
+
+We all knew from the start that this was bound to happen...
+Let's finally talk about how i ended up as a C language purist.
+
+So, now that we've officially put the whole OOT syndrome behind us,
+there's one more thing we need to cover before diving into the rest of the story.
+That is, my gradual transition from C++ to C that was silently happening
+int the background.
+
+Because it wasn't a sudden shift. It happened naturally, almost on its own,
+the deeper I got into programming. With every passing day and every line of code I wrote,
+I found myself leaning more and more toward writing C-style code without realizing it at first - 
+because as a beginner, the differences between C++ and C were still pretty "muddy" at the time.
+
+To illustrate what I mean, let's take a look at a couple of examples of this,
+let's call it, behaviour, in action...
+
+[For loops]
+
+So, this is how I iterated over an array in Python...
+and this is how it could be done in C++.
+
+They look fairly similar in terms of syntactic sugar, if you ask me.
+But pretty quickly, I found myself favoring classic C-style for loops,
+even though C++ tutorials advised against it.
+
+[Vectors]
+
+In the beginning, I was using vectors - they were just like Python lists,
+which I was pretty familiar with. But again, after a while, I found myself getting
+more drawn to simple fixed-size C style arrays,
+all while C++ tutorials were once again telling me to do otherwise.
+
+[References]
+
+When I first learned how references work - and why it's beneficial to use them when
+passing something into a function - I was thrilled to use them.
+
+But again, with time and as I got better while working with pointers,
+I moved away from using references in favor of passing bigger things
+simply as pointers...
+all while, you guessed it, C++ tutorials were telling me otherwise.
+
+[Auto]
+
+Okay, this one, from the start, felt like a total joke to me.
+Besides testing the feature, I never really used it much. 
+I was like, why should I make my code more obscure and harder for my future self to read?
+
+[Conclusion]
+
+I skipped a ton of other C++ features like smart pointers,
+std::string/string_view, new and delete, lambdas, or iterators - 
+but all of them ended up the exact same way as the previous examples.
+They got ditched completely.
+
+Alright, but why did this happen?
+
+I think it was because I like simplicity, and I like explicitness
+- and at the beginning, I felt like that was exactly what C++ gave me.
+But since I'm the type of person who likes to know, at least to a certain degree,
+what's going on under the hood of every language feature being used... coupling that with:
+A: The language I was trying to, quote-unquote, understand being C++.
+B: Still being oblivious to what I should actually prioritize.
+...was a recipe for disaster.
+I remember that nearly every time I wanted 
+to understand a C++ feature, I was left with more questions than answers.
+
+And sometimes, I just gave up on trying to understand a
+feature and just used the simplest alternative available that also got the job done.
+Basically, over time, I unknowingly stripped C++ of it's ++. [pluses]
+and what I was left with was C.
+
+[ QUICK DISCLAIMER. C++ TUTORIALS CLARIFICATION ]
+I wasn't trying to discredit any C++ tutorials when I was listing all those features earlier.
+I understand that their goal is to teach you C++, not C. I brought that up more to highlight 
+how - even though the tutorials were telling me otherwise - I was still unconsciously drawn to C.
+
+[SHOW HORSE RACE GAMBLE]
+
+So, let's take a look at a project I was working on right around
+that time window when I was already moving away from the OOP mindset,
+but still, right before my switch to pure C.
+
+It was a simple horse race betting simulator,
+so while the gameplay is being shown,
+let's take a look at the code behind it.
+
+1. This is what the project structure looked like.
+2. This is how I learned to initialize my objects - very C-like.
+3. Display module, only using C standard library functions.
+4. And that's because I only used standard C headers in this project.
+5. From what I can actually see, the only C++ features I used were namespaces,
+   enum classes, and default member initialization of structs.
+   Oh, and there also weren't any classes, as I had gotten tired of using them.
+
+6. Overall, my code started becoming more procedural once again...
+
+Let's be honest, this was basically C at this point.
+
+So, what finally pushed me over the edge and turned me into a bit of a C zealot, at least for a while?
+
+Ultimately, I think it was the culmination of a few things coming together.
+
+First and foremost - leaving behind the OOP mindset,
+made me realize just how much harm I had actually done to
+myself by looking at everything through that paradigm.
+
+I also recognized that - even though I don't think it was as damaging to my learning progress as OOP - 
+I really should have started out in a language where I had to manage memory myself.
+
+Add to that my genuine frustration with those two realizations,
+and I just reached a point where I was completely fed up.
+
+[ SHOW HOW I PROGRAM C ]
+THIS VIDEO.
+THIS COMMENT SUMMES UP MY C++/C REALTIONSHIP.
+
+And what made this bubble burst was watching this video.
+
+Why this video in particular? First, I think it's genuinely really good
+and I just wanted to recommend it. Second, right under this video,
+there's a comment that sums up the last few minutes of my video perfectly.
+
+So why this video in particular?
+First off, I've been looking for an excuse to mention it anyway because it's really good.
+But second, right under this video, there's a comment that pretty much sums up the last
+few minutes of my video perfectly.
+
+From then on, I was completely sure that C was the right language for me and,
+for a while, I didn't even want to hear about any other languaguages. [show .cpp -> .c]
+
+[LOOSE ENDS, WAVEPHONK CODER]
+
+I think we all have that one dream project - 
+the reason we wanted to learn to code in the first place.
+For me, it was always a Minecraft clone.
+
+But before moving on to the main event - which was diving headfirst into game engine programming
+and 3D graphics - I stayed a little longer in the realm of terminal-based programs,
+famous C codebases, and my child-like drive of wanting to know everything there was
+about programming and computers...
+
+Ready? So, Let's jump into a rapid-fire breakdown of what I was up to back then...
+
+{ SINGLE HEADER }
+
+When I discovered single-header libraries from the legendary Sean Barrett
+and saw just how simple and painless including someone else's code could be,
+the idea intrigued me instantly.
+So, to better internalize and understand the pattern, I tried recreating it myself.
+
+[Time Ur Code]
+
+Simple timing library - more of a proof of concept than anything else.
+But what makes it kind of stand out is that it's one of the very few projects
+I consider GitHub-worthy. It is based on the Linux system call clock_gettime
+and even includes a few examples.
+
+[HeHe Headers]
+
+HeHe Headers :D
+Basically a wanna-be Sokol-like collection of reusable C tools.
+
+The overall style - and especially the dynamic array implementation - was
+heavily inspired by nob.h made by Tsoding. 
+Besides having two data structures,
+It has selective includes, cross-platform timing capabilities and 
+even some bit manipulation helpers.
+
+And as You can see, it's pretty macro-heavy...
+Is it just me, or does every C programmer go through a macro phase?
+
+{ NCURSES }
+
+The contrast between simple graphics and underlying complexity in roguelike games has always amazed me.
+But I quickly realized that making a roguelike game is no easy task.
+Still, that hasn't stopped me from trying out Ncurses and having some fun.
+
+[DunGen]
+
+The name says it all, but just look at those dungeons - they look dope.
+I remember being really happy with the final result and having a lot of fun writing it.
+
+Also worth mentioning is that around that time,
+I was in the process of dissecting the source code of Martin's Dungeon Bash,
+made for the 7DRL Challenge.
+
+And It was a really humbling and educational experience.
+But the main things it taught me were how I can like store/layout data in-code,
+and secondly, Makefiles. Because from that point onward, I never touched CMake again.
+
+Overall, It's just one of those projects that will always have a special place in my heart.
+
+[Binarotator]
+
+A way for me to practice binary number system and individual bit manipulation.
+Its overall architecture resembles the previously mentioned Roguelike.
+I remember being especially happy with how the main function turned out.
+Oh and let's not forget to give that name at least some credit.
+
+[Menu]
+
+Menu system skeleton.
+
+I'm including this mostly as an excuse to mention the Doom 1 source code,
+which I was deep into browsing back then.
+
+I feel like reading John Carmack's code has always taught me a ton,
+even if it was sometimes hard to wrap my head around certain modules
+and how they interact with each other.
+
+But one of the modules I went deep into was the menu system - hence this project.
+And hey, I even stopped being afraid of global variables!
+
+{ DATA STRUCTURES AND ALGORITHMS }
+
+"Data structures and algorithms" - a phrase I've heard an endless number of times.
+Even early in my Python days, I implemented basic algorithms like bubble sort and
+tried writing classic data structures like linked lists.
+But without understanding memory and pointers, even a linked list was just
+too abstract to implement without relying on tutorials.
+
+[ Linked list and others ]
+
+A part of my journey was definitely reading about, implementing,
+and experimenting with different data structures.
+
+Stacks, queues, LIFO, FIFO, dynamic arrays, ring buffers, tree-like data structures,
+free lists, and intrusive linked lists - if they weren't implemented in a real project,
+they were at least tried out in a sandbox environment. 
+This hands-on experience gave me a better feel for where to use them if the need ever arose.
+
+But funnily enough, with experience, you realize that most of
+the problems you encounter can be solved just
+by using good old linear buffers. 
+And maybe that's why I never felt the need to dive deeper into more complex data structures.
+
+Speaking of data structures, I really recommend checking out Our Machinery blog.
+They have an incredible 3 part series on this exact topic.
+And since were at it, this video right here is a complete must-watch...
+
+[ Shakespeare ]
+
+"To be, or not to be..."
+
+But the question you are probably asking yourself is:
+What is Shakespeare doing in a programming video? XD
+
+I don't know how this idea came to me, but I wanted to build a project
+that counted word frequencies. And what better way to stress test it than
+using all of Shakespeare's works in a single text file - which is around 370,000 lines long.
+(Three hundred seventy thousand)
+
+At first, I used a naive approach with a dynamic, buffer-like data structure.
+I don't remember the exact timings, but to analyze this file,
+it took around 10 minutes - maybe a little less.
+
+And here comes the part that made this project really memorable for me:
+To speed things up, i implemented my first dynamic hash table wich used linear probing approach.
+This single addition cut the time down to around 20 seconds.
+
+And obviously, the word 'the' was the winner...
+
+{ General exploration }
+
+But since Computer Science interested me as a whole,
+I also invested a lot of time, not on building anything specific,
+but on what I would call was general exploration.
+
+My goal was to see what's possible and to keep expanding my mental model of computing.
+
+And having now learned from my past mistakes, and with C as a backbone,
+I was able to approach learning and picking resources much more wisely.
+Basically, I realized that if I want to truly understand something,
+I need to start at the lowest level of abstraction and work my way up,
+rather than the other way around.
+
+[ Computer architecture and hardware ]
+
+Okay, maybe that title is a bit of a stretch for what I actually did... 
+Because to really understand computer architecture, I'd probably have to
+build a computer from scratch. But hear me out.
+
+So, I learned about byte ordering - difference between Big Endian and Little Endian.
+I dabbled in Assembly language, messing around with registers and low-level instructions, 
+I also explored SIMD, experimenting with vector processing and executing instructions in parallel.
+
+Whole memory hierarchy: how reading from disk is slow, RAM is faster, but cache is lightning fast.
+
+So, wanting to know more, I dived straight into CPU caches - L1, L2, and L3.
+That naturally led me down the rabbit hole of cache lines, spatial locality,
+cache hits, and cache misses. Which directly connects to row-major versus column-major ordering -
+showing me how data layout in memory and code structure could directly impact performance.
+
+I even bought an Arduino kit to experiment with microcontrollers.
+
+Basically, I just wanted to get a solid
+understanding of what hardware likes, and what it hates.
+
+[ Operating systems ]
+
+Same rule applies here: I'd probably need to build one from scratch to truly get it.
+But given our limited time on Earth, I had to settle for at least getting the high-level overview...
+
+So I learned about the Kernel - what its job actually is, and why modern systems maintain
+a strict wall between user space and kernel space. That led straight into how OSs manage
+RAM using Virtual Memory, giving every program the illusion that
+it has its own private memory all to itself.
+
+To get myself more familiar with Linux, I remember following this book,
+working through code examples, and taking notes.
+
+That's where I learned what a process actually is,
+and how each one gets its own layout: text, data, heap, and stack.
+
+And where there are processes, there's process creation.
+So I got into forking, parent and child processes, process IDs (PIDs), signal handling...
+I also touched on threads, context switching, CPU scheduling, and Inter-Process Communication (IPC).
+
+Overall, having spent my whole life as a regular desktop user,
+I was amazed by how much power over the operating system you unlock through programming.
+And honestly, with the amount of times I visited this site back in the day,
+I might as well have set it as my homepage! XD
+
+[ Programming languages ]
+
+Wait - programming languages? Plural?
+
+I thought you didn't want to hear about any other programming languages...
+(maybe like stop abdruptly?)
+
+Well, let me explain...
+
+Of course, C became my primary language...
+And of course, I went deep into it...
+And given C's simplicity and small core footprint, 
+actually mastering it felt achievable this time around...
+
+I distinctly remember that Beej's Guide to C Programming was the resource
+that helped me iron out what I already knew and fill in whatever missing
+pieces were left in my C knowledge.
+
+Things like how arrays decay into pointers,
+how structs handle padding bytes,
+or how you can offset into a member of a struct.
+Unions, tagged unions, type punning, pointer arithmetic,
+static, extern, typedefs, gotos...
+and even some of the more obscure features
+like Variable-length arrays, X-Macros or variadic functions...
+
+So... 
+by this point, I basically knew C was all I would ever need from a programming language.
+But...
+Over time, once my frustration with other languages cooled off a bit, I kept coming back to
+that common advice: learning a new language expands your horizons...
+
+And I just couldn't help myself...
+
+So, I played around with Go, which I actually really liked right from the get-go...
+some JavaScript, a little bit of Zig, a bit more of Odin,
+Lua, Bash scripting... and even Lisp...
+Though, let's just say my low-level brain didn't exactly click with Lisp - 
+even if REPL-driven development was a genuinely fascinating concept...
+
+[ Networking and the web ]
+
+The internet always felt like magic to me.
+And now, equipped with a bit more knowledge of how computers operate,
+I naturally wanted to demystify it - at least a little bit...
+
+First, I wanted to get the big picture:
+
+So I started with The OSI model,
+followed by TCP/UDP and how they differ,
+DNS lookups, ISPs...
+
+Then came the nitty-gritty:
+
+[SHOW BEEJS GUIDE TO NETWORK PROGRAMMING]
+Sockets - which are basically the foundation of
+how two computers exchange data.
+IPv4, IPv6, ports, the HTTP protocol, and what protocols even are in the first place.
+
+I played around with different net-related programs: Ncat, Wireshark, tcpdump...
+I learned a bit about encryption - PGP, public and private keys...
+
+And of course, if we're talking about the web, HTML and CSS couldn't be left out.
+But I have to be honest... HTML wasn't really my cup of tea, so I quickly lost interest...
+
+/* Why am i doing this again?? */
+
+[ And a lot of reading... ]
+
+Well, what a shocker...
+But not only through countless books, blogs, or forums...
+But through a lot of C code, especially the larger, more famous open-source projects.
+
+And even though I'm mentioning it last, I really do think it's
+one of the best ways to improve as a programmer.
+And isn't that obvious?
+Imagine you're a carpenter - wouldn't you learn and gain valuable insights
+just by examining the finished work of another more skilled carpenter?
+
+Yet, despite this,
+I was always hesitant and intimidated by the thought of jumping into massive codebases.
+But luckily for me it all changed when I read through the DOOM 1 source code I mentioned earlier.
+I noticed how much positive change it brought in a relatively short timeframe,
+just by examining this codebase.
+It basically felt like I discovered a learning exploit, and I got hooked on doing exactly that.
+
+And at the time of me writing this script, this is what my open-source folder looks like...
+and that's not even all of them.
+However, reading other people's code can only get you so far.
+You also have to write code yourself...
+
+{ Before we move on... }
+We need to clear up a few things first.
+
+To start off, this rapid-fire breakdown we just went through wasn't really in order - 
+some projects were actually made during a phase we haven't gotten to yet.
+
+Why?
+
+Since my focus from now on will mostly shift towards game engines and 3D graphics either way,
+I didn't want to constantly jump back and forth between unrelated projects, 
+which is why I listed them now. 
+But don't worry, I still have a few aces up my sleeve,
+though they're still in that same ballpark.
+
+As for general exploration...
+all you need to know is that this behavior was 
+happening right from the start to the very end - 
+the only variable being, my current focal point.
+
+Also...
+Some of you might have noticed that the way I presented this section seemed
+a bit rushed and lacked depth. But that was intentional!
+How I delivered it was my attempt to give you a feel for what learning was actually like for me.
+
+Because, honestly, whatever learning structure I had set for myself when starting
+out was thrown right out the window.
+Just to give you an idea of how it looked: 
+One day I'd be researching, let's say, line drawing algorithms,
+and the very next day I'd be diving into how compilers work.
+Or, if I came across a term I didn't know or hadn't encountered yet,
+I'd immediately start researching it.
+And the number of times I had to look up the same terms over and over was almost comical - 
+but honestly, I think that's just how learning programming goes sometimes.
+
+Looking back, was that the wisest approach? Probably not. Optimal? Definitely not.
+But even though, more often than not, I barely scratched the surface of these different topics,
+it still helped me connect the dots and see the bigger picture.
+
+Okay...
+
+So, from when I started using Linux at the beginning of June 2025
+to when I shifted my focus mostly to 3D graphics and game engine programming,
+3 months had passed. And if we do a little math, that means it was the beginning of September.
+
+I remember that exact moment, because I had promised myself that right
+after getting back from vacation, I was finally going to jump into 3D graphics for real.
+And you can be sure that I took my laptop with me on that trip, just so I wouldn't lose
+even a single day of learning.
+
+I told you I was obsessed...
+
+//////////////////////////////////////////
+// GAME ENGINES, 3D GRAPHICS... AND AI? //
+//////////////////////////////////////////
+
+[ AI ANEGDOTES BRIEFING ]
+
+Right from the start, I knew there was no avoiding AI in this video.
+
+I initially wanted to save it for the end, but I realized this video could
+just as easily be titled: What it's like learning to code during the AI boom.
+And ignoring it any longer would only hinder my storytelling potential - and deprive you,
+especially those who learned before AI, of a unique perspective on what it's like learning right now.
+
+And since I've basically been using AI on a daily basis for a while now,
+I think I owe you an explanation. But to keep things interesting,
+instead of doing it all in a separate section, I figured I'd drop in a few - 
+let's call them 'AI Anecdotes' - from time to time.
+
+Starting now...
+
+[ AI ANEGDOTE: early days... ]
+[W OGOLE NIE WYMIENIAC AI Z NAZWY UZYWAC TYLK LLM?]
+
+Before I got into programming, I barely saw AI as anything useful.
+My earliest memory of interacting with an LLM was when my sister and I
+used it to generate funny stories about our cats.
+
+Of course, my perception of AI likely would have changed eventually - even if I had never 
+gotten into programming - simply because back then, it was still a relatively quiet topic
+in the mainstream. But in programming circles, it was already unavoidable...
+
+As you know, I took learning to program pretty seriously.
+So, I took all the advice to heart that said I shouldn't use AI to solve problems for me.
+
+And that's why in the early days, as I was really hyped about my newfound interest,
+I basically used it as a fellow colleague, chatting with it about computer science as a whole.
+And let's face it: whatever code it spat out back then, I wouldn't have been able to
+tell the good from the bad anyway.
+
+In the end, I'm glad I got introduced to LLMs through programming,
+because I started out with a sort of inherent skepticism towards it...
+
+And we're back... [During transition?]
+
+Rendering real-time 3D graphics is easily one of the coolest things that computers have made possible.
+And demystifying how 3D graphics work at a fundamental level was its own separate side quest.
+
+But if I had to pick my main quest - the overarching
+goal that pushed me forward the most during this whole endeavor -
+It was understanding how to build games from scratch, and for that matter,
+any piece of interactive software.
+
+Yes, I know that's a broad goal to have...
+
+But when it dawned on me just how much work went into all the games I'd ever played,
+I just wanted to know how it all worked and be able to replicate it myself, or at least try.
+
+- Wait, So you're telling me you had no idea making games is hard?
+- I knew making games was hard, but not that hard...
+
+And that goes to making any piece of software bascially.
+Because the funny thing is, without having even the slightest idea
+of how computers work, I was somehow oblivious to that fact my whole life.
+ 
+So, what better way to practice general software development and touch upon many
+different aspects of computer science than building a game engine?
+
+Plus, let's not forget - I'm a gamer at heart, so that's what I was drawn to the most anyway.
+
+And having never even tried out any mainstream game engine, it was shaping up to be a fun ride.
+But one thing you can be sure of: I read the code of every open-source engine
+I could get my hands on...
+
+[ ATTEMPT NO. 1 - ARCHITECTURE ]
+
+Yes... LearnOpenGL is where it all starts.
+And all I needed to know to go with it was that OpenGL was what Minecraft used for its rendering.
+
+Now, this should be the moment where I show you my very first triangle, but unfortunately,
+I lost that code. So instead, I can show you my next creation, which was a slightly rotated quad.
+
+Okay, but seriously...
+
+Rather than boring you with the details of my very first attempts - which were mostly focused
+on understanding the OpenGL way of doing things anyway - why don't I just show you the final result
+and talk a little bit about how I got here...
+
+But first things first...
+
+For the sake of the video, I had to simplify things a bit, because what I called 
+"Attempt No. 1" was actually the result of many more tries - like, for example, this abomination...
+
+First of, you can clearly see the Carmack influence here.
+
+But the reason I called it that is because I made it look way more professional than it actually was...
+The functionality was practically non-existent, yet I already had, like, 20 freaking files, XD.
+You see, when I made my first attempts at architecting something bigger on my own,
+I placed way too much emphasis on splitting the code into appropriate files right away,
+rather than letting the architecture evolve naturally...
+And I don't know about you, but from today's perspective,
+I can definitely smell a bit of OOT syndrome still lingering in me.
+
+As embarrassing as it was, thankfully, this time I realized my mistake pretty quickly.
+And - would you look at that - it was all thanks to reading code.
+
+Nuklear Immediate UI example code, to be exact.
+
+Because when I saw just how much functionality you can pack into a single source
+file, like making a full-on file browser in, for lack of a better metric,
+less than a 1,000 lines of code. While it still being totally readable and understandable.
+I started questioning my life decisions...
+
+So I quickly adjusted. 
+
+From that point on, I keep every new project in a single main.c for as long as possible,
+without even thinking about how to split it into different files.
+And you don't even realize how much this - what I'd go as far as calling a 
+purely cosmetic change - actually impacted my coding. 
+It freed up my mind to focus on the important things, like, for example,
+what the computer actually needs to DO.
+
+And isn't that just a beautiful piece of C code? ...
+
+[ NUKLEAR RESCUE END ]
+
+By now, i'd probably be showing you the earlier versions of my enigne
+but i also came to another conclusion...
+
+i shoudl just stick to one codebase and continously iterate on it...
+
+you see, up to this point, i never really committed to building something bigger.
+for one, i was basically always in 'learning the next thing' mode.
+not to mention that to me, the idea of starting a new project always sounded way
+more exciting than working on one for a longer period of time.
+
+sure, i read a lot of big codebases, but i never actually lived in one - and i needed that experience.
+i knew i might not know everything, which was what really bothered me, not gonna lie...
+but there's just no other way around it.
+
+so, to keep my compulsions to start new projects at bay,
+i forced myself to keep adding on to this one project - even if i wasn't fully happy
+with how it was turning out.
+
+But I also needed some guidance...
+Because after a few attempts of my own, it was the big-picture architecture that
+I was constantly second-guessing and obsessing over.
+Yeah, call it obsession-ception at this point... or just analysis paralysis.
+
+I lacked that initial push and the confidence that I wasn't falling into yet another trap.
+As silly as it might sound, I simply wanted the reassurance that I was finally heading in the
+right direction.
+
+Because what's crucial to understand here is that I had never, ever talked about 
+my code with another living human being.
+All I had was my own judgment - which, as we saw, failed me - and whatever AI... [spits out]
+
+[ AI ANEGDOTE: don't give me any code... ] [ THE DOUBTS??? ]
+
+From the begininng I viewed AI as a threat... if not
+to my new found, coudl turn into profession, intrest,
+then to my belief that using it inappropriately could
+negatively impact my overall ability to learn.
+
+I knew I was part of the first wave of people learning to code in the age of AI.
+I saw what 90s programmers could achieve without it.
+
+But I also saw how, if used correctly, AI could truly accelerate whatever you want to learn.
+At first, I only used it for math - when it came to programming, I hesitated a little longer.
+But having something at my fingertips that I could talk to about programming was just too
+good to give up. No, vibe coding was always out of the question
+- after all, I wasn't doing all of this just to achieve results.
+The only result I was after back then was wanting to deeply understand the craft.
+
+Basically, from the midpoint of my Pygame era, AI became a tool I was using daily...
+asking questions, chatting with it, bouncing ideas around, sending snippets of my own code to verify...
+even looking for words of encouragement...
+And what quickly became a habit of mine was adding 'don't give me any code...' 
+to the end of every message.
+
+But what if?
+What if I'm misusing it?
+What if it just fed my mind bad information?
+After all... it happily answered any questions i had about SOLID principles...
+
+#ENDIF [ AI ANEGDOTE: don't give me any code... ]
+
+... generated, wich i didn't fully trust.
+
+So, in my mind, there were two options...
+
+I could just follow Handmade Hero, right? But in the end, I found the second option to be less... 
+let's say, 'hand-holdy' - get it? - and required more effort from me, making it feel
+way more like active learning rather than passive.
+
+So I decided to pick an already existing project that was closest to whatever I
+wanted to build, trying to mimic and understand the 'why' behind the architecture,
+while leaving the actual implementation to me.
+
+And I ended up going with OurCraft by LowLevelGameDev.
+
+I wanted to live in one codebase, but I ended up living in two.
+Because for most of my first attempt, I was just one Alt-Tab away from his code.
+Or whatever you call Alt-Tabbing on Linux...
+
+But anyway...
+The first thing that grabbed my attention was how nicely the GLFW-specific code was 
+separated from the rest of the game, and how it just hands control over to the game-specific
+code with a single function.
+
+Or take something as simple as gathering input.
+On my own, I was really struggling with how to set it up cleanly.
+But thanks to his code, I realized input is really just a state container 
+that you update and pass into your program.
+I honestly felt a bit stupid.
+
+[gleter2d]
+
+But what I really liked - to the point where I just had to build my own version - was his 2D library.
+In fact, you've already seen what my mine can do, because entire 2D rendering relies on it.
+
+But oh boy, text rendering... I never would have thought how much goes into ordinary text rendering,
+especially since we just expect it to work on every single device.
+I've probably spent a couple of days just trying to piece it together on my own - 
+and it wasn't even truly on my own, but, as the saying goes: We stand on the shoulders of giants.
+
+Anyway, thanks to this approach:
+
+1. I had a solid core architecture, to work on for future attempts.
+2. It also helped me notice my tendency to overcomplicate solutions.
+3. But more importantly, it gave me the much-needed confidence to finally move forward on my own.
+
+So i ended up also adding...
+
+- Basic sound playback using OpenAL as a backend, along with my own custom .WAV loader.
+- Remember DunGen? Well, I played around with meshing code and actually built a custom mesher for it.
+- And even the early beginnings of my voxel-style game...
+
+So in the end, I had pretty much everything a game needs, 
+but I wasn't entirely satisfied with the result.
+
+Like, in terms of architecture, I was finally pretty happy.
+Sure, it was messy, but I was confident I could build on it.
+Thanks, LowLevelGameDev!
+
+But what really kept bothering me... and that's where my personality comes in...
+When something interests me, I want to be thorough.
+I don't like moving on to the next thing until I understand the current one.
+And even though, as you can see, I managed to render 3D graphics, it was more of a mimicry
+on my part rather than a true understanding - especially since I was using a third-party math library.
+
+That, and I also heard that doing a rewrite from scratch makes you a better programmer - 
+so you know what's coming...
+
+But before we move on to my second attempt, I feel like I owe you an explanation...
+
+[ AI ANEGDOTE: partner in c... ]
+
+Because at this point, I was using AI extensively for coding...
+and I would be lying if I said otherwise...
+
+So let's get a bit more specific about what my usage looked like.
+Quick disclaimer, tho: I've never used specialized coding agents - just standard web-browser LLMs.
+
+- So, while we're on the subject, yes - LLMs are great for quickly summarizing larger codebases.
+The same goes for any documentation I was having hard time understanding;
+I'd just ask it to explain things in simpler terms.
+
+- In many cases, it probably saved me days of banging my head against the wall
+trying to solve a bug or figure out some other issue.
+And Sometimes the solution was so
+obscure that I was just like, "Okay... I would've been stuck here for days if not for AI"
+I can only imagine how hard it was for programmers back in the day.
+
+- Using it to help with configs like Neovim or VS Code was another huge time-saver.
+
+- Or use it for things like, "Okay, I'm using this library, give me a quick rundown of 
+its most important features." Or, "I'm using GLFW and calling CreateWindow - what's going on under
+the hood, and what's a more low-level way of doing it?".
+
+And after using AI for a while - once my usage matured a bit 
+- it sort of became this final verifier of my code.
+Whatever I wrote, I'd send it over to the LLM and ask, "What do you think?",
+"What can I change?","Is this a good approach?".
+Embarrassingly, sometimes I'd do this without even running the code first.
+
+It became such a strong habit that, after a while, I realized that what
+I feared had actually happened...
+
+And I remember thinking to myself...
+"Can you really code without an LLM beside you?"
+So if I had to pick one thing that was a bad habit on my part, it would be this.
+
+Now, I'm not saying I never took code from AI...
+Becouse there are pieces here and there where LLM was the main author.
+and in nearly every piece of code I wrote, you can find traces of how it affected the end result.
+But I always tried to make sure that the first attempt came from me, no matter how shitty it was...
+
+#endif /* [ AI ANEGDOTE: partner in c... ] */
+
+[ ATTEMPT 2 - MATH ]
+
+You see, I neglected learning math when I switched to C++...
+Even I knew I needed to focus on one thing, and since programming... Yes.
+But in the back of my mind, I always knew that I eventually had to catch up
+on my math backlog too. And there was quite a lot of it... And, as you can imagine,
+cracks started to show when I moved to OpenGL.
+
+How should I put this...
+
+(1) I only knew how to solve equations of this complexity.
+    while I was trying to understand this.
+
+(2) I couldn't solve this...
+    while I was trying to solve this.
+
+So, as you can see, there was a bit of a problem...
+
+So to fix it, learning math was added back my daily routine - 
+two hours a day, every day, no excuses. And I eventually found myself studying calculus,
+but that's a story for another time...
+
+Anyway, 3D... 
+I knew I was missing something when it came to understanding it,
+because it still felt like magic. And, taught by experience, it was
+clear I had to render it myself - pixel by pixel.
+
+So we start with our canvas and a way to modify individual
+color values across it, easy enough.
+Now line drawing, it was tougher... But eventaully i managed to write this...
+
+Yes, another rotating cube, but this time in real 3D space...
+And you know what else exists in that 3D space? 
+Our 2D canvas... and that was the "aha" moment.
+Because all we're really doing is projecting the points of our geometry onto
+that plane and it's all governed by a suspiciously simple perspective divide formula.
+
+But since I don't feel competent enough to explain all that math in detail,
+I'll just point you to a video that does this masterfully.
+
+And believe it or not, two days after I finally grasped the essence of 3D graphics by 
+spending days carefully going through the lessons on ScratchAPixel, Tsoding dropped this
+video doing the exact same thing in 20 minutes. And I was just like... bruh. 
+At least i knew i was on the right track and ScratchAPixel is still one of the 
+best 3D resources out there.
+
+Okay, but back to OpenGL, this is what
+came out of my second attempt...
+
+So when it comes to architecture, not much changed, though for sure when starting this rewrite,
+I had a much better idea of how I wanted to set up everything. For example, the whole input
+handling got a lot cleaner this time around.
+
+I also built a very basic OBJ loader, implemented cubemaps by following LearnOpenGL,
+and finally messed around with lights.
+
+[ lamath.h ]
+
+And Since we are in the math chapter, I naturally had to write
+my own single-header math library - lamath.h
+Turns out, it wasn't as hard as I initially thought it would be,
+and the sheer joy of using my own code to compute and render things was incredibly satisfying.
+
+[ frames ]
+
+But some of you might also wonder where the UI is.
+Since I've never really had a massive need for a UI for my projects,
+it was never a priority, but of course I experimented with a few immediate-mode UI libraries.
+
+However, using those without understanding the technology behind
+them just did not sit right with me. So I decided to try building my
+own version as its own separate project using Raylib.
+
+It's nothing more than a basic prototype of an immediate-mode UI system,
+but building it really challenged me, and I even did a couple of rewrites - 
+what you are seeing is its third iteration. 
+I especially like the concept of draw commands, which lets you plug the UI 
+into any custom renderer as long as it supports a few simple drawing functions.
+
+[elog...]
+
+With all that code floating around, I should probably finally talk about how I debugged it.
+For the most part, I've always been a print debugger. 
+Of course, I familiarized myself with practically most of the debuggers available on the market,
+but most of the time, one or two print statements were enough to find the issue in codebases of my size.
+However, I was so tired of writing printf("%d") every single time that I created this... elog.h
+
+The description says it's all - I even put the letters in there just so I wouldn't
+forget the percent flags... And it turned out to be the piece of code I carried over
+to almost every project.
+
+[ Mr4Programming tutorials, RadDebugger, Math ]
+
+Other than that, I discovered Mr4Programming's tutorials and followed those for a bit,
+and a concept of a base layer really caught my attention. I've also read through the RAD Debugger
+code by Ryan Fleury and obviously studied math in the background...
+Also living in one codebase for an extended period of time
+naturally leads to leaving way more random comments and notes to self...
+
+[ Podsumowanie... ]
+
+Overall, starting from scratch after working in the same codebase 
+for at least two months was a breath of fresh air, and I could see almost
+instantly how much I'd progressed in programming. 
+And if I had to describe how my second rewrite felt, it's that all of the concepts
+I'd learned in the first codebase had really cemented themselves in my mind.
+
+But the time has come to get back to my old roots...
+Because at that point, from a programming perspective and when it came to system calls,
+I actually knew more about Linux - which I'd only been using for less than half a year - 
+than Windows, which I'd used my entire life.
+And I wanted to familiarize myself with the Windows API as well.
+Plus, it was the perfect excuse to finally watch some Handmade Hero...
+
+[ ATTEMPT 3 - MEMORY ]
+
+Memory... Even though I was starting to experiment with memory arenas
+during my second attempt, I don't feel like I quite fully grasped the concept
+of memory and how to work with it until basically the end of my journey.
+But not to get too far ahead of ourselves - here is the classic Handmade Hero gradient...
+
+I've only watched the series until like day 15 or something,
+but that was enough to get an introduction to the Windows API and more...
+
+So what were my impressions of Windows system programming as someone coming from Linux?
+Let's be real - it's a mess sometimes, and reading through MSDN is a challenge in its own right.
+That said, in some areas I actually quite like the Windows way of doing things,
+and how standardized everything feels...
+
+But I treated watching Handmade Hero more as a way to fill in gaps in my knowledge,
+so it was mostly going on in the background...
+
+[ Bomberouge, Unity build ]
+
+Meanwhile, in the foreground, I was working on another project of mine...
+But since I wanted to take a little break from constantly thinking in 3D space and OpenGL,
+I figured I would try making a 2D roguelike-type game using SDL and also
+try something new in the process...
+
+...specifically, a Unity Build.
+
+And honestly, it clicked for me right away.
+You see, I've always had problems with properly setting up header files...
+Well, maybe not problems, but working with them was always a bit of a headache,
+whereas a unity build completely got rid of that problem for me and 
+actually made writing code much more intuitive.
+What is included first is what the rest of the code can see. That's all.
+Not to mention how much it simplified the build process.
+
+Anyway, here is Bomberouge... version 0.3
+So that's how it looks, but as for the more interesting parts...
+
+It has 8-directional movement.
+Master-and-target tile system, where logical position and visual animations
+are linearly interpolated between them.
+Instead of drawing straight to the screen, It renders to textures
+first and then draws those onto the main viewport.
+I also started using the base concept.
+and I left some of the more tedious work to an LLM...
+
+Obviously, adding chain explosions was next on the list,
+though maybe one of you will want to continue this project...
+
+Overall, I remember it being really refreshing to finally work on something
+completely different instead of constantly doing just OpenGL and 3D stuff.
+Combine that with the unity build I mentioned earlier, and writing code became kinda effortless - 
+honestly giving me that same sense of freedom I got when I moved away from an OOP mindset.
+Oh, and SDL has also really grown on me - to the point where I decided to use it instead
+of GLFW going forward...
+
+/* ROBMY RZECZY WIELKIE. */
+
+[Identity Crisis...]
+
+This was also the point where I started having, for lack of a better phrase,
+an identity crisis... or maybe a lack of direction would be a better way to put it?
+Because I wasn't quite sure where I wanted to take this whole programming endeavor.
+
+Since I'd already invested a massive amount of time - meaning every waking hour -
+into programming, it would be nice to find a way not to let all that effort go to waste.
+Don't get me wrong, I love learning just for the sake of learning.
+But on the other hand, it would be nice to actually make a living doing what you love...
+
+...and what I loved programming the most were games - and, by extension, game engines.
+
+But let's be real: gamedev is one of the hardest niches out there.
+Making games as a solo dev is tough, and you never know if you'll ever actually succeed.
+At the same time, landing a job in the gaming industry without a degree felt almost impossible - 
+to the point where I even considered going to college.
+Not to mention all the AI doom and gloom floating around...
+
+I thought about maybe trying to become a graphics programmer,
+knowing full well I still had a lot of work ahead of me. Because of that,
+I even tried out some of the newer APIs like Vulkan.
+I also realized that programming is so much more than just writing code and 
+depending on what you want to build, it requires a ton of domain-specific knowledge.
+
+Basically, what it boils down to is that I came to see I already had enough
+knowledge to go in whatever direction I wanted -
+and now, it was just a matter of focusing on that one thing...
+And time and time again, I kept coming back to the same conclusion: 
+working on game-like programs is simply what I enjoy the most...
+
+[ETER]
+
+And that's exactly what I did...
+Here it is - my final rewrite, and what I consider to be the project that,
+to this day, best represents my current skill level.
+
+It might not look that impressive, I know, but for me it
+represents all the gathered, distilled knowledge I've accumulated,
+along with my developed code style, all brought together in one codebase.
+
+And that's why I want to go more carefully over this one,
+starting at the base camp...
+
+[BASE]
+
+Okay, so base_raw is a file that doesn't depend on any includes - raw macros only.
+Compare that, for example, to base_io, where those macros depend on two standard library headers.
+
+We also have base_memory containing a memory arena - which this time got named
+a "scratch buffer" for whatever reason, though at least a comment explains what it really is.
+
+A lightweight random library based on some xorshift magic...
+
+My math library got another rewrite, and now it also lives in base.
+It uses a cool trick - if I remember right, I saw it in the raddebugger codebase - 
+where, thanks to a union, you can treat a vector either as an array or as separate members.
+We even have BASED_PI here.
+
+And obviously, we couldn't go without length-based strings and types.
+
+So that was the base, and now for what's built on top of it...
+
+[ENGINE AND GAME]
+
+So we start with three distinct platforms - or how I like to think about them,
+entry points to the whole program. Since the GLFW one needs an update and the Windows
+one still needs to be implemented, we'll go with the SDL.
+
+So the platform code is only responsible for:
+opening a window,
+setting up the OpenGL context,
+allocating a chunk of memory upfront for the whole application,
+handling timing, 
+initializing both the engine and the game,
+and gathering input.
+
+And then it basically drops control into the game loop,
+which takes a pointer to the game context and the engine context -
+which are also globally accessible - along with the input state and delta time.
+For some unknown reason, I also passed a pointer to the renderer, even though it
+already lives inside the engine - but whatever.
+
+Okay, so both the engine and the game have their own permanent and transient memory sections,
+which are partitioned according to their needs in their respective init functions.
+The engine is responsible for initializing the renderer. Meanwhile, the game loads assets - which,
+thinking about it now, would actually be a better fit in the engine - and initializes the chunk mesher,
+chunk generator, and chunk manager.
+
+So that trio works on chunk data that's stored as a flat 3D array,
+where each block is an unsigned 1-byte integer along with it's world-grid position.
+
+As you can see, the chunk generator is basically a placeholder right now - it only varies the block 
+type and height per chunk. And the chunk mesher just loops over every block and each of its faces,
+generating a quad wherever it hits the edge of the chunk or borders an empty neighbor.
+
+The chunk manager is probably the most interesting one of the three
+though to make sense of it, we gotta look at how the renderer works...
+
+Beyond the obvious things like ShaderPrograms, textures, and framebuffers, 
+the renderer started out trying to be this super generic "loop over object buffer
+and draw preloaded meshes" kind of system. I ditched that idea pretty quickly and 
+basically stripped it down to just distinguishing between indexed and non-indexed buffers,
+tailoring them directly in code for whatever I needed to render.
+
+And all the game code gets is one big rendering function that takes in a bit of data,
+the most important being ChunkRenderData - so how do we obtain it?
+
+Coming back to the game code, that's where ChunkManager comes into play. 
+
+So basically, there are two buffers: 
+one holds chunk data in RAM, and the other lives on the GPU and stores rendering
+data by using the index buffer I mentioned earlier. I don't know what to call this
+data structure, but it's basically a slot buffer where an array of booleans keeps
+track of which slots are free to take.
+
+And there's a cool little side story that stuck in my mind about how this Manager's name came to be...
+
+So in game dev, the -Manager suffix is everywhere.
+But there's one thing I've always hated doing: naming structs or systems without really having
+a "feel" for the name myself and how it came to be.
+
+And while working on the chunk system , I realized I needed to
+basically keep in sync both CPU-side buffer with the GPU-side one and managing that
+freely in code was quickly becoming a pain. And this was the first time I stumbled across a
+problem where calling something a "Manager" felt earned and came from my own understanding.
+
+And now since this made the data centralized, I could just create one clean function
+that takes in the chunk manager and just returns render data.
+
+Okay, with the main pieces covered, let's walk through the game loop
+function to see how it all interacts together...
+
+We begin every frame by resetting the transient memory buffer...
+and this was the thing I found myself doing just to keep my code 
+easier to read.
+
+So at the state I left the project, this happens only once at startup -
+hence the chunks_not_yet_generated hack - but all that follows stems from player position.
+
+We set it to the origin.
+And from the current position, we get the surrounding world grid positions,
+which forms a square shape around the player with the size dependent on the viewing distance.
+And now that we have a list of world grid positions, we just generate the chunks in a loop,
+and then build a mesh for each one and send the data to the gpu buffer.
+
+Next up is the input part - player movement and camera rotation...
+
+And just before the rendering function, we extract the data that is needed,
+like the matrices and chunk render data.
+
+OpenGL does the drawing, and we start all over again... 
+but this time with the flag chunks_not_yet_generated set to false.
+
+Okay, so with that covered, near the end I remember I was in the process of implementing 
+2D rendering once again.
+I wanted to use it for text drawing - but this time, instead of using TTF fonts,
+I decided to embed the spritesheet from Bomberogue straight into the executable and
+then the engine console was next on the list.
+
+I also started experimenting with bounding boxes for 3D collision detection,
+struct serialization, and adding save file functionality...
+
+Also, my code is littered with asserts - like, everywhere I could shove one in, I did.
+Yes, yes, I know these get compiled out in release builds.
+AI made sure to remind me of this every time it saw it.
+
+As for performance, I knowingly left in a few inefficiencies, here and there,
+just to get things up and running. For example, the rendering function does 
+uniform location lookups every single frame instead of caching them - 
+or in the debug drawing system, where each draw function uploads data to the GPU 
+individually instead of batching everything in bulk.
+
+Okay... so that's the rough overview of how this codebase works...
+
+[MEMORY]
+
+But what about memory?
+
+So here's the note I left myself in that codebase, marking the day
+I feel like I finally conceptualized how to work with memory.
+
+What made it finally click, then?
+Overall, I think that it was just a bit of everything...
+
+Constantly doing rewrites.
+Constantly thinking about how something could be done simpler and more efficiently.
+Constantly seeking out new resources.
+Reading a lot of code probably helped, too...
+The niches I was into also made a difference.
+Graphics programming and game dev are all about performance - especially graphics programming,
+where so much of it comes down to moving data from RAM to the GPU.
+Heck, even learning how electricity travels down a wire made a difference in how I viewed memory,
+and computers in general. Yeah, getting into programming also sent me down that rabbit hole - here's
+a shift register chip I got working, for example...
+
+Anyway...
+That specific day really marked a turning point - that's why I left this note in the first place.
+It took a ton of effort to reach that conclusion, and yet, once I saw it for myself, it suddenly
+felt so simple.
+
+Of course, take all of this with a grain of salt, because what I'm about to say is just
+how I think about memory now.
+
+At the end of the day, all we really have is a linear buffer of bytes, 
+a number pointing into it, and the total size. How we interpret them is completely up to us.
+
+Okay, but if I had to pick specific resources that helped me the most in reaching 
+that conclusion, it would be:
+"Memory Allocation Strategies" blog post series by Ginger Bill,
+and Nic Barker's videos on arenas and allocators.
+
+Remember that quote, "The first programming language you pick does not matter"?
+I'd rephrase that a little...
+The first programming language you pick DOES matter.
+Once you learn how memory works, then the programming language doesn't matter.
+
+So, where does that leave someone who starts with agentic coding?
+
+[ AI ANEGDOTE: Present day ]
+
+I didn't want my previous takes on AI to sound overly negative.
+Rather, I wanted to capture that constant internal struggle and that weird
+dynamic that developed between me and LLMs while I was learning how to program
+and I'm not sure if I managed to pull it off.
+
+But now I kind of want to wrap up the topic of LLMs
+from today's perspective, now that I'm not as closed - minded about it as I used to be.
+
+Becouse the technology has come a long way since I started - and it's only been two years.
+And honestly, I feel like I entered programming at the last possible moment before
+the whole agentic coding wave completely took over, along with all the 
+"We don't need programmers", "CS is dead" and "It's over" talk.
+
+So over the course of making this video, I finally gave a specialized LLM coding tool a try - 
+and this is what I built in like three prompts but that's only because I told it to take things slow.
+
+And what can I say? Personally, the whole satisfaction factor is completely gone.
+I much prefer solving those little coding puzzles by myself and knowing what every single line does.
+As a gamer, it feels kinda like using cheats: it just sucks the fun part out of coding.
+
+But I'm also aware that if I want to stay competitive, I'll probably have to learn to use these tools.
+The way I see it, it's like a new update to a game everyone loved 
+that messed some things up and made half the player base mad.
+And now it's basically 2b2t anarchy server:
+since everyone uses them, you should probably be using them too.
+
+But even if it might not be that fun - and I still have my doubts, like how relying too
+heavily on agentic coding might atrophy my problem-solving skills going forward - I'm actually
+pretty excited for the future. I want to learn how to use these tools to build real projects,
+because from what I've seen, using them effectively is a skill on its own.
+
+[internet surfing]
+
+Another thing I wanted to mention, which has been on my mind for a while,
+is how LLMs have affected browsing the web.
+
+I grew up with the internet, and I'd say over the years, I got pretty good at digging up information.
+Now, though, internet scavenging has kind of lost its magic.
+The very first thing you see after typing anything in is an AI summary.
+
+And most of the time, it's right. And that's kinda the problem. 
+Becouse Over time, I started accepting it at face value - and I've found myself reading real 
+people's opinions less and less. It feels like AI has just made me lazier and removed 
+the struggle of exploring subjects on my own - and that struggle is also what helped 
+with memorization. And by the way, I've always found tailored, human-made learning 
+resources much better than LLM explanations - but on the other hand, with an LLM,
+you can ask really specific questions, tailored to You.
+So you see, there's a lot of back and forth going on.
+
+Yes, I know I can still browse the web normally, but i think we're going to end
+up with a lot less real discussion on the internet because of this.
+And Honestly, my biggest gripe with the whole thing is just that it's on by default
+and it's the very first thing you see. At least let people make a conscious choice
+about whether they want an AI summary or not.
+
+[end karpathy]
+
+All in all, this technology is here to stay whether we like it or not.
+And I totally get where all the pushback from programmers, artists, and others
+whose jobs have been - or could be - affected by this technology is coming from.
+
+You see, I'm kind of in the same boat. It undervalued everything I had accomplished, lowered 
+the value of the knowledge I worked to acquire in the eyes of potential employers,
+and raised the bar much higher for programmers overall.
+
+Still, I think this technology is a net benefit to humanity.
+Of course, it has its darker sides - especially when it comes to how
+all that training data was acquired.
+
+That's why it's in our best interest to learn how to live and work with it.
+To do that, we should start by understanding how it actually works, stripping 
+away some of that "magic" and stopping treating it like some all-knowing entity.
+Once you demystify it, you're much less likely to get manipulated by the hype.
+
+And if I had to point you to just one resource to get a solid mental model of how these things work,
+I really encourage you to watch Andrej Karpathy's video on the topic. They helped me a lot - 
+it's the best way to strip AI, agents, LLMs, call them whatever you want, of that illusion of magic.
+
+And if you use AI to learn anything, just remember to stay curious.
+Let it answer your questions, but don't let it skip the struggle for you.
+
+#endif [ AI ANEGDOTE: Present day ]
+
+[CLOSING TOUGHTS AND OBSESSION...]
+
+/* LOST PARTS OF MY SCRIPT... FUCK WINDOWS FOR DOING WHATEVER THE FUCK HE WANTS WITH MY COMPUTER... */
+
+[ positive changes ]
+
+But I don't regret a single thing.
+Because embarking on that journey brought nothing but positives.
+
+Just getting a feel for how these machines we call computers actually work - at least down
+to a certain level of abstraction - made it much easier for me to understand how the modern world
+functions. And opened my eyes to a lot of things I used to be completely oblivious to.
+
+[FNK]
+
+Even after just a little bit of Python - a language where memory is completely abstracted away - 
+it suddenly hit me that all the data apps and social media gather actually has to physically
+exist somewhere.
+
+Like, yeah - if you ask people, most of them will probably say, 
+'I know they collect our data.' I would have said the same thing.
+But it's one thing to know something, and another to truly understand it.
+You have to know how computers work to get a feel for the sheer scale of it all.
+
+Software is so prevalent in our lives that it should now be our priority
+to teach future generations the fundamentals of computing, so that we all - 
+as a human species - can make more informed decisions.
+
+Especially now, with the rise of LLMs that can find and connect patterns in the data we give away - 
+patterns that were previously hard, or nearly impossible, to uncover with human effort alone.
+
+It's not normal - not every piece of software needs to have KYC policies...
+Not every app needs access to our machines even when we aren't using it.
+Of course, There's much more to this, but I just wanted to put it out there.
+Then again, that's just coming from me - a random guy from Poland who just
+happened to fall in love with programming.
+
+[FNK END]
+
+On a more personal level, learning to program also changed me - and really boosted my confidence.
+
+It made it way easier to pick up complex software, like Blender, DaVinci Resolve, or FL Studio.
+Before, programs like that intimidated me - now I can just jump into any tool without fear.
+It also led me to discover so many amazing, intelligent people I probably never would have
+found otherwise.
+
+Oh yeah, and it also showed me that math is actually fun and beautiful - and all I
+needed was to find a real-world application for it.
+
+I think programming at its fundamentals isn't actually as hard as people make it out to be.
+It's just that all the layers of abstraction we've piled on top make it really difficult 
+for a beginner to see what the actual crux of computing is. And I know that firsthand,
+because I had to dig through all of those layers by myself.
+ 
+Overall, I'm just really happy that programming came into my life - a bit by accident,
+and honestly, it's a shame it didn't happen sooner, but better late than never, I guess.
+And if I had to go through all of this again, I would without hesitation...
+
+///////////////
+// OBSESSION //
+///////////////
+
+Okay, so why does it seem like I suddenly just stopped?
+Well, I never actually stopped...
+
+Here is a lexer I tried building to get a better understanding on how
+programming languages work, and a super chat app - which I started in order 
+to get familiar with multiplayer stuff, and where I finally programmed in text box functionality.
+
+Anyway... what stopped was that element of obsession.
+
+And I don't use that word lightly. Looking back at it today,
+it definitely carried strong traces of a genuine obsession. And if this video
+didn't speak for itself, I don't know what will...
+
+But that came with all the positives, as well as the negatives.
+For nearly two years, my mind was primarily occupied with coding.
+
+I dedicated nearly every waking hour to think, do and consume programming.
+I was on a walk, I was thinking about programming.
+I was out skating, I was thinking about programming.
+I was programming, I was thinking about... well, you get the idea.
+
+I wanted to cram all of that knowledge into my head in such a short amount
+of time that it actually hurt me, more than helped. 
+The amount of times I was in a terrible mood just because I didn't understand something right away...
+
+My mind has always been drawn to complex systems... and when it finally found an outlet...
+I was completely hooked.
+
+So what stopped the obsession, then?
+Well, another, more personal obsession came into my life - which also happened to line up
+with the moment I finally understood how to work with memory. That allowed me to finally
+stop thinking about programming day in and day out...
+And I guess I needed a little break anyway.
+
+Overall, it's been a pretty lonely, intense, yet fun journey - just me sitting in my room,
+listening to wave music, exploring, and coding away purely for my own enjoyment.
+
+Obsessions are nothing new to me - every time I find something I enjoy,
+I get consumed by it pretty quickly.
+But programming was different...
+Programming was the longest-lasting one by far...
+
+And guess what my obsession has been for the last few months...
+
+I don't know what my next obsession will be, but what I know for a fact is that I will...
+FOREVER BE CODING.
+
+//////////////////////////
+//       THE END        //
+//////////////////////////
+
+Written by Marcin Dworakowski... 2026
+
+#include <stdio.h>
+int main(int argc, char** argv)
+{
+    printf("Hello, YouTube!\n");
+    return 0;
+}

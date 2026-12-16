@@ -1,0 +1,1 @@
+proba stworzenia gry na pythonie z tutorialem :D

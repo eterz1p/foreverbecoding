@@ -1,0 +1,1 @@
+cl /Zi main.cpp -I./ -Iinclude/ SDL3.lib SDL3_ttf.lib enet64.lib ws2_32.lib winmm.lib

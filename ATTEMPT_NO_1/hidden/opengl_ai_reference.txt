@@ -1,0 +1,70 @@
+// Setup a buffer with per-vertex positions
+float positions[] = {
+    0.0f,  0.5f, 0.0f,
+   -0.5f, -0.5f, 0.0f,
+    0.5f, -0.5f, 0.0f
+};
+
+GLuint vbo;
+glGenBuffers(1, &vbo);
+glBindBuffer(GL_ARRAY_BUFFER, vbo);
+glBufferData(GL_ARRAY_BUFFER, sizeof(positions), positions, GL_STATIC_DRAW);
+
+// Configure how to read the buffer
+glVertexAttribPointer(0, 3, GL_FLOAT, GL_FALSE, 0, 0);
+
+// Set a static/constant value
+glVertexAttrib3f(0, 1.0f, 0.0f, 0.0f);  // Red color or constant position
+
+// ==========================================
+// SCENARIO 1: Attribute is ENABLED (default is disabled, so we enable it)
+// ==========================================
+glEnableVertexAttribArray(0);
+
+glDrawArrays(GL_TRIANGLES, 0, 3);
+// Result: Each vertex gets its OWN position from the buffer
+//   Vertex 0: (0.0, 0.5, 0.0)
+//   Vertex 1: (-0.5, -0.5, 0.0)
+//   Vertex 2: (0.5, -0.5, 0.0)
+// The glVertexAttrib3f value is IGNORED!
+
+// ==========================================
+// SCENARIO 2: Attribute is DISABLED
+// ==========================================
+glDisableVertexAttribArray(0);
+
+glDrawArrays(GL_TRIANGLES, 0, 3);
+// Result: ALL vertices get the SAME value from glVertexAttrib3f
+//   Vertex 0: (1.0, 0.0, 0.0)
+//   Vertex 1: (1.0, 0.0, 0.0)
+//   Vertex 2: (1.0, 0.0, 0.0)
+// The buffer data is IGNORED!
+
+
+`// Setup geometry buffer (positions) - attribute 0
+float triangle[] = { /* ... vertex positions ... */ };
+glBindBuffer(GL_ARRAY_BUFFER, positionVBO);
+glBufferData(GL_ARRAY_BUFFER, sizeof(triangle), triangle, GL_STATIC_DRAW);
+glVertexAttribPointer(0, 3, GL_FLOAT, GL_FALSE, 0, 0);
+glEnableVertexAttribArray(0);  // Use buffer for positions
+
+// Disable color attribute - we'll set it manually per object
+glDisableVertexAttribArray(1);
+
+// Draw red triangle
+glVertexAttrib3f(1, 1.0f, 0.0f, 0.0f);  // Red
+glDrawArrays(GL_TRIANGLES, 0, 3);
+
+// Draw green triangle (same geometry, different color)
+glVertexAttrib3f(1, 0.0f, 1.0f, 0.0f);  // Green
+glDrawArrays(GL_TRIANGLES, 0, 3);
+
+// Draw blue triangle
+glVertexAttrib3f(1, 0.0f, 0.0f, 1.0f);  // Blue
+glDrawArrays(GL_TRIANGLES, 0, 3);`
+
+Important Notes
+
+Default state: All vertex attributes start disabled
+The last set value persists: When you disable an attribute, it keeps using whatever value was last set with glVertexAttrib*()
+You can mix modes: Some attributes enabled (from buffer), others disabled (constant)

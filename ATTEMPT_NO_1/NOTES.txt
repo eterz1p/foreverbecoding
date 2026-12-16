@@ -1,0 +1,80 @@
+if w = 1 => then vec4 is a position in space.
+if w = 0 => then vec4 is a direction.
+
+MATRIX CHEAT SHEET
+[00 10 20 30]
+[01 11 21 31]
+[02 12 22 32]
+[03 13 23 33]
+
+// console prints not interfere with gdb tui.
+sudo gdb -tui your_program
+(gdb) tty /dev/pts/2
+(gdb) run
+
+Model ->       Right-handed
+World ->       Right-handed
+View/Camera -> Right-handed
+Clip ->        Left-handed 
+NDC ->         Left-handed
+
+Scale into a new matrix: mat4x4_scale_aniso(result, original, 2, 3, 4)
+Scale in-place:          mat4x4_scale_aniso(myMatrix, myMatrix, 2, 3, 4)
+
+Model = Translate * Rotate * Scale
+
+Code order                  = Multiplication order (left to right)
+Transform application order = Reverse of multiplication order (right to left)
+                              (so backwards in code)
+
+MVP = Projection * View * Model
+mat4x4 temp;
+mat4x4_mul(temp, view, model);
+mat4x4_mul(mvp, projection, temp);
+
+////////////////////////////////////////////////////////
+// UNDERSTANDING RGB AND PIXEL DATA IN GENERAL BETTER //
+////////////////////////////////////////////////////////
+unsigned char pixels[4] = {0, 128, 255, 64}; // This is how pixel data looks.
+stbi_write_png("test.png", 2, 2, 1, pixels, 2); // greyscale (1 channel)
+
+unsigned char pixels[12] = {  // RGB (3 channels):
+    255, 0, 0,    // Red
+    0, 255, 0,    // Green
+    0, 0, 255,    // Blue
+    255, 255, 0   // Yellow
+};
+stbi_write_png("test.png", 2, 2, 3, pixels, 2 * 3);
+/////////////////////////////////////////////////////////
+
+"..." makes sure your project-local version is found even if a system-wide one exists.
+<...> avoids accidental shadowing and says “this is a system or library header.”
+
+STREAM - The data store contents will be modified once and used at most a few times.
+STATIC - The data store contents will be modified once and used many times.
+DYNAMIC - The data store contents will be modified repeatedly and used many times.
+
+// Linear remapping //
+// f(x) = c + (x - a) × (d - c) / (b - a)
+// x is your input value
+// [a, b] is the input range
+// [c, d] is the output range
+
+Top-left origin (Y goes down)
+mat4x4_ortho(context.projection_matrix,
+             0.0f, viewport_width,     // X: left → right
+             viewport_height, 0.0f,    // Y: top → bottom
+             -1.0f, 1.0f);
+
+Bottom-left origin (Y goes up)
+mat4x4_ortho(context.projection_matrix,
+            0.0f, viewport_width,     // X: left → right
+            0.0f, viewport_height,    // Y: bottom → top
+            -1.0f, 1.0f);
+
+
+// SHADERS ARE BLACK MAGIC //
+smoothstep(0.0, 0.2, uv.x) works like this:
+When uv.x ≤ 0.0 → returns 0.0
+When uv.x ≥ 0.2 → returns 1.0 (not 0.2!)
+When 0.0 < uv.x < 0.2 → returns a smooth value between 0.0 and 1.0

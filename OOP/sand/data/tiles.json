@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Empty",
+    "id": 0,
+    "ascii": 32,
+    "walkable": true,
+    "color": [255, 255, 255, 255]
+  },
+  {
+    "name": "Sand",
+    "id": 1,
+    "ascii": 32,
+    "walkable": true,
+    "color": [237, 201, 175, 255]
+  },
+  {
+    "name": "Red sand",
+    "id": 2,
+    "ascii": 32,
+    "walkable": true,
+    "color": [204, 102, 51, 255]
+  }
+]

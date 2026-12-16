@@ -1,0 +1,45 @@
+Socket => a way to speak to other programs using standard Unix file descriptors.
+Eg: Stream sockets(SOCK_STREAM), Datagram sockets(SOCK_DGRAM), Raw sockets (cool stuff :D)
+Stream sockets use TCP | Datagram sockets use UDP (both use IP for routing - whatever that is XD)
+TCP =>	makes sure your data arrives sequentially and error-free.
+UDP => user datagram protocol
+IP => Internet protocol.
+DNS => Domain Name System. translates human readable domain names(google.com) to machine readable IP addresses
+
+*If losing a little data is worse than waiting for it => TCP
+*If speed matters more than perfectly delivered data => UDP
+
+Layered network model:              More unix-like model:
+
+-Applicatiob                     |-Application layer(telnet, ftp)
+-Presentation			 |-Host-to-Host transport layer(TCP, UDP)	
+-Session			 |-Internet Layer(IP and routing)
+-Transport			 |-Network access layer (ethernet, wifi, or whatever)
+-Network  			 |
+-Data link   			 |
+-Physical (let's get physical!)  |
+
+The Internet Protocol Verison 4 => IPv4 (eg: 192.0.2.111) 32-bit
+The Internet Protocol Version 6 => IPv6 (eg: 2001:0db8:c9d2:aee5:73e3:934a:a5ae:9551) 128-bit
+
+Loopback IP address => "The machine im running on now."
+Loopback of IPv4 - 127.0.0.1
+Loopback of IPv6 - ::1
+
+Network byte order => Big Endian 
+Host byte order => Little Endian
+Convert the number to network byte order before they go out on the wire,
+and convert them to host byte order as they come in off the wire.
+
+/* Htons ntohs fuckery */
+Memory Trick:
+h = host (your computer)
+n = network
+TO direction: htons = host-TO-network, ntohs = network-TO-host
+/* ENDIF */
+
+
+
+
+
+

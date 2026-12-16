@@ -1,0 +1,91 @@
+Basic Directory Operations
+Opening/Reading:
+
+    opendir() - Open directory for reading
+    readdir() - Read next entry from directory
+    closedir() - Close directory stream
+    rewinddir() - Reset to beginning
+    telldir() / seekdir() - Save/restore position in directory listing
+    scandir() - Read entire directory into sorted array
+    readdir_r() - Thread-safe version (deprecated, use readdir())
+
+Creating/Removing:
+
+    mkdir() - Create directory
+    mkdirat() - Create directory relative to fd
+    rmdir() - Remove empty directory
+    remove() - Remove file or empty directory
+
+Changing:
+
+    chdir() - Change current working directory
+    fchdir() - Change directory using fd
+    getcwd() - Get current working directory
+    get_current_dir_name() - GNU extension
+
+Advanced/Lower-Level
+
+Directory File Descriptors:
+
+    open() with O_DIRECTORY - Open directory as fd
+    fdopendir() - Convert fd to DIR*
+    dirfd() - Get fd from DIR*
+
+Walking Directory Trees:
+
+    nftw() / ftw() - Tree walk functions
+    fts_open() / fts_read() / fts_close() - More powerful tree traversal
+
+Getting Directory Info:
+
+    stat() / lstat() / fstat() - Get file/directory metadata
+    fstatat() - stat() relative to directory fd
+
+Links and Special Operations
+
+    link() - Create hard link
+    linkat() - Hard link relative to directory fd
+    symlink() / symlinkat() - Create symbolic link
+    readlink() / readlinkat() - Read symlink target
+    unlink() / unlinkat() - Remove link/file
+    rename() / renameat() / renameat2() - Move/rename
+
+Monitoring (inotify - file system events)
+
+    inotify_init() / inotify_init1() - Create inotify instance
+    inotify_add_watch() - Watch file/directory
+    inotify_rm_watch() - Remove watch
+    Read events from inotify fd
+
+Attributes & Permissions
+
+    chmod() / fchmod() / fchmodat() - Change permissions
+    chown() / fchown() / lchown() / fchownat() - Change ownership
+    access() / faccessat() - Check access permissions
+    umask() - Set default permission mask
+
+Extended Attributes (xattr)
+
+    setxattr() / lsetxattr() / fsetxattr() - Set extended attribute
+    getxattr() / lgetxattr() / fgetxattr() - Get extended attribute
+    listxattr() / llistxattr() / flistxattr() - List attributes
+    removexattr() / lremovexattr() / fremovexattr() - Remove attribute
+
+Directory-specific System Calls
+
+    getdents() / getdents64() - Low-level directory reading (what readdir() uses)
+    sync() / syncfs() / fsync() / fdatasync() - Flush changes to disk
+
+Mounting & Filesystems (requires privileges)
+
+    mount() / umount() / umount2() - Mount/unmount filesystems
+    pivot_root() - Change root filesystem
+    chroot() - Change root directory for process
+
+Useful Structs to Know
+
+    struct dirent - Directory entry (from readdir())
+    struct stat - File/directory metadata
+    DIR - Directory stream (opaque)
+
+The *at() family of functions (like openat(), mkdirat(), unlinkat()) are super important for avoiding race conditions and working with relative paths safely!

@@ -1,0 +1,28 @@
+// CONNECT
+Conceptual flow (Connect to a server with a socket)
+Resolve host: getaddrinfo() → list of addresses
+Create socket: socket()
+Connect: connect() to one of the addresses
+Send/Receive data: send() / recv()
+Close socket: close()
+
+// LISTEN
+Conceptual flow (TCP listening server)
+Resolve local address: getaddrinfo() with AI_PASSIVE
+Create socket: socket()
+Set options: setsockopt() (optional)
+Bind socket: bind()
+Start listening: listen()
+Accept clients: accept() → new socket
+Send/receive data: send() / recv() on new socket
+Close sockets: close()
+
+// WHY BIND WHEN YOU ARE THE SERVER?
+Server: “I must tell the world where to find me” → bind()
+Client: “I just want to talk to the server” → OS chooses port for me
+
+You can implement an HTTP server in C and send HTML/JS to the browser
+For interactivity, you may need:
+WebSocket library for C (e.g., libwebsockets)
+Or just handle AJAX polling with plain HTTP
+The animation / blinking cursor itself is handled in the browser with HTML/CSS/JS — no need to “animate” from C.

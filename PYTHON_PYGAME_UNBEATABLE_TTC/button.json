@@ -1,0 +1,22 @@
+{
+    "button":
+    {
+        "colours":
+        {
+            "normal_border": "#458B74",
+            "normal_bg": "Black",
+            "normal_text": "#458B74"
+        },
+        "font":
+        {
+            "size": "20",
+            "bold": "1"
+        },
+        "misc":
+        {
+            "shape": "rounded_rectangle",
+            "shape_corner_radius": "10",
+            "border_width": "1"
+        }
+    }
+}

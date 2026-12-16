@@ -1,0 +1,4 @@
+:lua vim.diagnostic.open_float()
+:lua vim.lsp.buf.hover()
+:lua vim.lsp.buf.definition()
+:=vim.lsp.buf <= help for those uptop

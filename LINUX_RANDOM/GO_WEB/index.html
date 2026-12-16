@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Page</title>
+</head>
+<body>
+    <h1>LEAVE A MEMO</h1>
+    <p>Hyhy</p>
+    <style>
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: Black;
+        }
+
+    </style>
+
+    <form action="/do-something" method="POST">
+        <input type="text" name="userInput" placeholder="Type something">
+        <button type="submit">Send to GO GO backend</button>
+    </form>
+
+    <canvas id="myCanvas" width="800" height="600"></canvas>
+    
+    <script>
+        const canvas = document.getElementById('myCanvas');
+        const ctx = canvas.getContext('2d');
+        
+        // Draw a red rectangle
+        ctx.fillStyle = 'red';
+        ctx.fillRect(50, 50, 200, 100);
+    
+        ctx.fillStyle = 'orange';
+        ctx.fillRect(0, 0, 200, 100);
+        
+        // Draw a blue circle
+        ctx.beginPath();
+        ctx.arc(400, 300, 75, 0, Math.PI * 2);
+        ctx.fillStyle = 'blue';
+        ctx.fill();
+    </script>
+</body>
+</html>

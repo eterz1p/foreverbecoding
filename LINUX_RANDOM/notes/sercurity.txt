@@ -1,0 +1,32 @@
+# Even better - create dedicated user just for server
+
+sudo useradd -r -s /bin/false serveruser <= user wich gets immidiently disconnected from shell.
+sudo -u serveruser ./myserver <= run from eter type account <:ETA:> commands to serveruser as you also cant connect to it even with sudo
+
+# These work (running commands as serveruser):
+sudo -u serveruser ./myserver          ✅
+sudo -u serveruser whoami              ✅  
+sudo -u serveruser ls                  ✅
+
+# These fail (trying to get shell as serveruser):
+su - serveruser                        (immediate disconnect)
+sudo -u serveruser bash                (no shell allowed)
+ssh serveruser@localhost               (no shell allowed)
+
+
+//// SAFE WAY TO CREATE FILES THAT SERVERUSER CAN USE ///////
+# Create a shared directory for your server files
+sudo mkdir /opt/myserver
+sudo chown eter:eter /opt/myserver
+sudo chmod 755 /opt/myserver
+
+# Put server files there
+cp myserver /opt/myserver/
+cp index.html /opt/myserver/
+
+# Run from there
+sudo -u serveruser /opt/myserver/myserver
+//// SAFE WAY TO CREATE FILES THAT SERVERUSER CAN USE ///////
+
+
+

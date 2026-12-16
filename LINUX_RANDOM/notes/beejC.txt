@@ -1,0 +1,4 @@
+=== I/O ===
+
+-Streams are largely categorized two diffrent ways: text and binary.
+

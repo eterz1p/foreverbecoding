@@ -1,0 +1,60 @@
+*** My notes taken while reading Advanced Linux programming! ***
+
+=== Standard I/O ===
+
+stdout - is buffered, data sent to it is not sent to console util the buffer fills (use fflush(stdout) to flush it)
+stderr - is unbuffered, data is sent immideintly.
+
+=== Exit Codes === 
+
+echo $? <--- prints out the recents program exit code!
+
+By convention, an exit code of zero denotes successful execution.
+
+=== Environment ===
+
+GNU/Linux provides each running program with an environment.
+The environment is a collection of variable/value pairs.
+export ENVVARIABLE= fadfs (export command in shell creates env variable something like PATH, USER etc.)
+
+=== Defensive codin ===
+
+A good objective to keep in mind is that bug unexpected errors shoudl cause the program
+to fail drammaticaly as early as possible. (that's smart, ngl);
+
+Use assert liberally in your programs!
+
+In well written programs that make use of many system calls. is often the case that more of
+the code is made to handle the errors of system calls rather than program itself.
+
+Always read the manpage carefully when using a system call!!!
+
+Blockign function -> function execution is halted until the call is completed!
+
+Link libraries at the end of gcc/g++ to avoid linker errors (they are evaluated from left to right in the terminal)
+
+### PROCESSESS ###
+
+fork => makes a child process that is the exact copy of the parent process. (at least in the beggining.)
+exec => replace the program running in a process with another program.
+
+Linux sheldues child and parent indepentently, so thers no guareantee one will run first before the other one.
+
+=== Signals ===
+
+Signals are asynchronous, when a program recievies a signal it process it immideintly no matter where in execution it is.
+
+### THREADS ###
+
+Conteptually, a thread exists within a process.
+
+Threads are "finer grained" unit of execution than process.
+
+When you invoke a program, linux creates a process and in that process
+creates a single thread wich runs the program sequentiallu (pretty normal to me!)
+
+Unlike processes forks (child etc.) threads share the same program memory and what one thread changes
+others will see, so to speak.
+
+
+
